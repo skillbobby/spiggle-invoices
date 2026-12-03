@@ -6,7 +6,7 @@
 	*	 GPL v3 or above
 	*
 	* Website:
-	*	http://www.simpleinvoices.org
+	*	https://github.com/skillbobby/spiggle-invoices
 	*/ --}}
 
 	<input type="hidden" name="action" value="insert" />

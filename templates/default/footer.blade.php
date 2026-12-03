@@ -1,14 +1,14 @@
         </div>{{-- /container-xl --}}
     </div>{{-- /page-body --}}
     @php
-        $appName = $config->app?->name ?? ($LANG['simple_invoices'] ?? '');
-        $appWebsite = $config->app?->website ?? 'http://www.simpleinvoices.org';
+        $appName = $config->app?->name ?? ($LANG['spiggle_invoices'] ?? '');
+        $appWebsite = $config->app?->website ?? 'https://github.com/skillbobby/spiggle-invoices';
         $footerText = $config->app?->footer_text ?? ($LANG['thank_you_for_using'] ?? '');
         $footerLinks = [
             ['label' => $config->app?->footer_link1_label ?? $appName, 'url' => $config->app?->footer_link1_url ?? $appWebsite],
-            ['label' => $config->app?->footer_link2_label ?? ($LANG['forum'] ?? ''), 'url' => $config->app?->footer_link2_url ?? 'http://www.simpleinvoices.org/+'],
-            ['label' => $config->app?->footer_link3_label ?? ($LANG['blog'] ?? ''), 'url' => $config->app?->footer_link3_url ?? 'http://www.simpleinvoices.org/blog'],
-            ['label' => $config->app?->footer_link4_label ?? ($LANG['support'] ?? ''), 'url' => $config->app?->footer_link4_url ?? 'http://www.simpleinvoices.org/forum'],
+            ['label' => $config->app?->footer_link2_label ?? ($LANG['forum'] ?? ''), 'url' => $config->app?->footer_link2_url ?? 'https://github.com/skillbobby/spiggle-invoices/+'],
+            ['label' => $config->app?->footer_link3_label ?? ($LANG['blog'] ?? ''), 'url' => $config->app?->footer_link3_url ?? 'https://github.com/skillbobby/spiggle-invoices/blog'],
+            ['label' => $config->app?->footer_link4_label ?? ($LANG['support'] ?? ''), 'url' => $config->app?->footer_link4_url ?? 'https://github.com/skillbobby/spiggle-invoices/forum'],
         ];
     @endphp
     <footer class="footer footer-transparent d-print-none">

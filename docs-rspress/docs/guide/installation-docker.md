@@ -1,13 +1,13 @@
 # Docker Installation <span class="badge bg-success">Recommended</span>
 
-Docker is the fastest way to run Simple Invoices. The included `Dockerfile` and `docker-compose.yml` handle everything: PHP, Nginx, database, and frontend assets.
+Docker is the fastest way to run Spiggle Invoices. The included `Dockerfile` and `docker-compose.yml` handle everything: PHP, Nginx, database, and frontend assets.
 
 ## Quick Start
 
 ```bash
 # Clone the repository
-git clone https://github.com/simpleinvoices/simpleinvoices.git
-cd simpleinvoices
+git clone https://github.com/skillbobby/spiggle-invoices.git
+cd spiggle-invoices
 
 # Copy and configure environment
 cp .env .env.local
@@ -25,7 +25,7 @@ The application will be available at `http://localhost:8888`. Login with the def
 
 ## Choosing a Database
 
-Simple Invoices supports three database backends. Switch by editing your `.env.local` file and using the matching compose command:
+Spiggle Invoices supports three database backends. Switch by editing your `.env.local` file and using the matching compose command:
 
 ### MySQL / MariaDB (default)
 
@@ -63,7 +63,7 @@ Copy `.env` to `.env.local` and adjust the following key settings:
 | `SI_DB_PORT` | Database port | `3306` |
 | `SI_DB_USER` | Database username | `root` |
 | `SI_DB_PASSWORD` | Database password | `rootpassword` |
-| `SI_DB_NAME` | Database name | `simple_invoices` |
+| `SI_DB_NAME` | Database name | `spiggle_invoices` |
 
 ### Application
 
@@ -132,7 +132,7 @@ For storing biller logos on S3-compatible object storage:
 
 | Service | Description | Port |
 |---------|-------------|------|
-| **simpleinvoices** | PHP-FPM + Nginx serving the application | `8888` |
+| **spiggle-invoices** | PHP-FPM + Nginx serving the application | `8888` |
 | **db** | MariaDB database (optional with SQLite) | `3307` |
 | **adminer** | Web-based database management tool | `8081` |
 
@@ -154,7 +154,7 @@ To update to the latest version:
 
 ```bash
 git pull
-docker compose build --no-cache simpleinvoices
+docker compose build --no-cache spiggle-invoices
 docker compose up -d
 ```
 
@@ -191,7 +191,7 @@ The Dockerfile sets correct permissions automatically (`chown -R www-data:www-da
 ### Rebuilding after dependency changes
 
 ```bash
-docker compose build --no-cache simpleinvoices
+docker compose build --no-cache spiggle-invoices
 docker compose up -d
 ```
 

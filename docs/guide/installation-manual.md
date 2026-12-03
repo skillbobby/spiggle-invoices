@@ -19,11 +19,11 @@ For environments where Docker is not available or when you prefer full control o
 
 ### 1. Extract Files
 
-Place the Simple Invoices files in your web server's document root:
+Place the Spiggle Invoices files in your web server's document root:
 
 ```bash
-git clone https://github.com/simpleinvoices/simpleinvoices.git /var/www/html/simpleinvoices
-cd /var/www/html/simpleinvoices
+git clone https://github.com/skillbobby/spiggle-invoices.git /var/www/html/spiggle-invoices
+cd /var/www/html/spiggle-invoices
 ```
 
 ### 2. Create the Database
@@ -32,16 +32,16 @@ Create a database and user in your database server:
 
 **MySQL / MariaDB:**
 ```sql
-CREATE DATABASE simple_invoices CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+CREATE DATABASE spiggle_invoices CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 CREATE USER 'simpleuser'@'localhost' IDENTIFIED BY 'your_password';
-GRANT ALL PRIVILEGES ON simple_invoices.* TO 'simpleuser'@'localhost';
+GRANT ALL PRIVILEGES ON spiggle_invoices.* TO 'simpleuser'@'localhost';
 FLUSH PRIVILEGES;
 ```
 
 **PostgreSQL:**
 ```sql
 CREATE USER simpleuser WITH PASSWORD 'your_password';
-CREATE DATABASE simple_invoices OWNER simpleuser;
+CREATE DATABASE spiggle_invoices OWNER simpleuser;
 ```
 
 > **SQLite:** No separate database server is required. The database file will be created automatically in `databases/sqlite/`.
@@ -63,7 +63,7 @@ SI_DB_HOST=localhost
 SI_DB_PORT=3306
 SI_DB_USER=simpleuser
 SI_DB_PASSWORD=your_password
-SI_DB_NAME=simple_invoices
+SI_DB_NAME=spiggle_invoices
 
 # Security
 SI_NONCE_KEY=your_random_secret_string
@@ -109,10 +109,10 @@ The application uses `index.php` as the front controller. Enable `mod_rewrite` a
 
 ```apache
 <VirtualHost *:80>
-    DocumentRoot /var/www/html/simpleinvoices
+    DocumentRoot /var/www/html/spiggle-invoices
     ServerName invoices.yourdomain.com
 
-    <Directory /var/www/html/simpleinvoices>
+    <Directory /var/www/html/spiggle-invoices>
         AllowOverride All
         Require all granted
     </Directory>
@@ -127,7 +127,7 @@ The included `.htaccess` already handles URL rewriting for clean URLs.
 server {
     listen 80;
     server_name invoices.yourdomain.com;
-    root /var/www/html/simpleinvoices;
+    root /var/www/html/spiggle-invoices;
     index index.php index.html;
 
     client_max_body_size 10000M;
@@ -230,7 +230,7 @@ Check that:
 Recurring invoices require a cron job to trigger generation:
 
 ```bash
-*/5 * * * * /usr/bin/php /var/www/html/simpleinvoices/cli/cron.php
+*/5 * * * * /usr/bin/php /var/www/html/spiggle-invoices/cli/cron.php
 ```
 
 Add this to your crontab to automatically generate recurring invoices every 5 minutes.

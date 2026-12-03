@@ -14,7 +14,7 @@ class LegacyLogger
 
     public function __construct(string $filePath)
     {
-        $this->logger = new Logger('simpleinvoices');
+        $this->logger = new Logger('spiggle-invoices');
         $handler = new StreamHandler($filePath);
         $handler->setFormatter(new LineFormatter("[%datetime%] %level_name%: %message% %context%\n", null, true, true));
         $this->logger->pushHandler($handler);

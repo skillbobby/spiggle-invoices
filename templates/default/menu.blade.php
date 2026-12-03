@@ -1,7 +1,7 @@
 @stack('hook_tabmenu_start')
 @php
-    $appName = $config->app?->name ?? ($LANG['simple_invoices'] ?? '');
-    $appWebsite = $config->app?->website ?? 'http://www.simpleinvoices.org';
+    $appName = $config->app?->name ?? ($LANG['spiggle_invoices'] ?? '');
+    $appWebsite = $config->app?->website ?? 'https://github.com/skillbobby/spiggle-invoices';
     $appWebsiteLabel = $config->app?->website_label ?? ($LANG['website'] ?? '');
     $authEnabled = ((int) ($config->authentication->enabled ?? 0)) === 1;
     $currentUserEmail = $authEnabled ? ($_SESSION['SI_Auth']['email'] ?? '') : '';

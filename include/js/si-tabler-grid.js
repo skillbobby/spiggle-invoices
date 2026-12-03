@@ -1,5 +1,5 @@
 /**
- * Simple Invoices - Tabler.io data grid (vanilla JS, no jQuery)
+ * Spiggle Invoices - Tabler.io data grid (vanilla JS, no jQuery)
  * Drop-in replacement for flexigrid using existing XML endpoints.
  * Uses GET params (page, rp, sortname, sortorder, query, qtype) and XML format:
  * <rows><page>1</page><total>N</total><row id=""><cell><![CDATA[...]]></cell>...</row></rows>

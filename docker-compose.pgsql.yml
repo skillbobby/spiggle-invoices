@@ -1,4 +1,4 @@
-# PostgreSQL override for Simple Invoices
+# PostgreSQL override for Spiggle Invoices
 #
 # Usage:
 #   docker compose -f docker-compose.yml -f docker-compose.pgsql.yml up
@@ -9,14 +9,14 @@
 #
 # Required environment variables (add to your .env file):
 #   POSTGRES_PASSWORD=yourpassword
-#   POSTGRES_DB=simple_invoices
+#   POSTGRES_DB=spiggle_invoices
 #   POSTGRES_USER=siuser
 #   SI_DB_USER=siuser
 #   SI_DB_PASSWORD=yourpassword
-#   SI_DB_NAME=simple_invoices
+#   SI_DB_NAME=spiggle_invoices
 
 services:
-  simpleinvoices:
+  spiggle-invoices:
     depends_on:
       db:
         condition: service_healthy
@@ -27,23 +27,23 @@ services:
       - SI_DB_PORT=${SI_DB_PORT:-5432}
       - SI_DB_USER=${SI_DB_USER:-siuser}
       - SI_DB_PASSWORD=${SI_DB_PASSWORD:-sipassword}
-      - SI_DB_NAME=${SI_DB_NAME:-simple_invoices}
+      - SI_DB_NAME=${SI_DB_NAME:-spiggle_invoices}
 
   # Replace MariaDB with PostgreSQL
   db:
     image: postgres:16-alpine
     environment:
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-sipassword}
-      POSTGRES_DB: ${POSTGRES_DB:-simple_invoices}
+      POSTGRES_DB: ${POSTGRES_DB:-spiggle_invoices}
       POSTGRES_USER: ${POSTGRES_USER:-siuser}
     ports:
       - "${DB_PORT:-5432}:5432"
     volumes:
       - pgsql_data:/var/lib/postgresql/data
     networks:
-      - simpleinvoices-net
+      - spiggle-invoices-net
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-siuser} -d ${POSTGRES_DB:-simple_invoices}"]
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-siuser} -d ${POSTGRES_DB:-spiggle_invoices}"]
       start_period: 20s
       interval: 5s
       timeout: 5s

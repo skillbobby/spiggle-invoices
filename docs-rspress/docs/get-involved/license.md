@@ -1,6 +1,6 @@
 # License
 
-Simple Invoices is licensed under the **GNU General Public License v3 (GPLv3)**.
+Spiggle Invoices is licensed under the **GNU General Public License v3 (GPLv3)**.
 
 ## What This Means
 
@@ -21,7 +21,7 @@ Simple Invoices is licensed under the **GNU General Public License v3 (GPLv3)**.
 
 ## Contributing
 
-By contributing to Simple Invoices, you agree that your contributions will be licensed under the same GPLv3 terms.
+By contributing to Spiggle Invoices, you agree that your contributions will be licensed under the same GPLv3 terms.
 
 ## Full License Text
 

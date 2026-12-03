@@ -1,6 +1,6 @@
 ;<?php @header("location: ../index.php"); exit(0);?>
-; Simple Invoices configuration file
-; - refer http://www.simpleinvoices.org/config for all options
+; Spiggle Invoices configuration file
+; - refer https://github.com/skillbobby/spiggle-invoices/config for all options
 
 ; Production site configuration data
 [production]
@@ -9,7 +9,7 @@ database.utf8                       = true
 database.params.host                = localhost
 database.params.username            = root
 database.params.password            = ''
-database.params.dbname              = simple_invoices
+database.params.dbname              = spiggle_invoices
 database.params.port                = 3306
 
 authentication.enabled              = true
@@ -21,13 +21,19 @@ authentication.http                 =
 
 ; Export / PDF / precision / confirm line-item delete live in si_system_defaults (Settings → System Preferences)
 
-email.host                          = localhost
+; smtp uses PHPMailer. mailjinny posts to the MailJinny transactional API.
+; Local Mailpit: driver smtp, host 127.0.0.1, port 1025, smtp_auth false.
+; Production: driver mailjinny, and set email.mailjinny_key.
+email.driver                        = smtp
+email.host                          = 127.0.0.1
 email.smtp_auth                     = false
 email.username                      = 
 email.password                      = 
-email.smtpport                      = 25
+email.smtpport                      = 1025
 email.secure                        = 
 email.use_local_sendmail            = false
+email.mailjinny_url                 = "https://app.mailjinny.com/api/v1"
+email.mailjinny_key                 =
 
 ; S3-compatible storage for biller logos (MinIO, AWS S3, etc.)
 s3.enabled                          = false
@@ -60,12 +66,12 @@ phpSettings.error_log               = tmp/log/php.log
 ; Staging site configuration data inherits from production and
 ; overrides values as necessary
 [staging : production]
-database.params.dbname              = simple_invoices_staging
+database.params.dbname              = spiggle_invoices_staging
 database.params.username            = devuser
 database.params.password            = devsecret
 
 [dev : production]
-database.params.dbname              = simple_invoices_dev
+database.params.dbname              = spiggle_invoices_dev
 debug.error_reporting               = E_ALL
 phpSettings.display_startup_errors  = 1
 phpSettings.display_errors          = 1

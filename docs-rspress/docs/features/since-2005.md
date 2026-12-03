@@ -1,6 +1,6 @@
 # Since 2005: 20+ Years of Invoicing
 
-Simple Invoices has been helping businesses get paid since **2005**. That's over two decades of continuous development, community feedback, and real-world invoicing.
+Spiggle Invoices has been helping businesses get paid since **2005**. That's over two decades of continuous development, community feedback, and real-world invoicing.
 
 ## Timeline
 
@@ -33,4 +33,4 @@ Choosing invoicing software is a long-term decision:
 - **Institutional knowledge**: The codebase has been refined through real-world feedback
 - **Community trust**: Thousands of users depend on it daily
 
-Simple Invoices is one of the longest-running open-source invoicing projects on the web.
+Spiggle Invoices is one of the longest-running open-source invoicing projects on the web.

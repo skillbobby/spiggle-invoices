@@ -15,18 +15,18 @@ declare(strict_types=1);
 function si_global_config_seed_values(): array
 {
     return [
-        'app_name' => 'Simple Invoices',
-        'app_logo' => '',
-        'app_website' => 'http://www.simpleinvoices.org',
-        'app_website_label' => 'Website',
-        'app_footer_link1_label' => 'Simple Invoices',
-        'app_footer_link1_url' => 'http://www.simpleinvoices.org',
-        'app_footer_link2_label' => 'Forum',
-        'app_footer_link2_url' => 'http://www.simpleinvoices.org/+',
-        'app_footer_link3_label' => 'Blog',
-        'app_footer_link3_url' => 'http://www.simpleinvoices.org/blog',
-        'app_footer_link4_label' => 'Support',
-        'app_footer_link4_url' => 'http://www.simpleinvoices.org/forum',
+        'app_name' => 'Spiggle Invoices',
+        'app_logo' => 'images/common/logo.svg',
+        'app_website' => 'http://invoices.test',
+        'app_website_label' => 'Spiggle Invoices',
+        'app_footer_link1_label' => 'Spiggle Invoices',
+        'app_footer_link1_url' => 'http://invoices.test',
+        'app_footer_link2_label' => '',
+        'app_footer_link2_url' => '',
+        'app_footer_link3_label' => '',
+        'app_footer_link3_url' => '',
+        'app_footer_link4_label' => '',
+        'app_footer_link4_url' => '',
         'app_footer_text' => 'Thank you for using',
     ];
 }

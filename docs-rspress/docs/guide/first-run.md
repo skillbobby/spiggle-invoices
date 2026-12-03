@@ -1,6 +1,6 @@
 # First Run
 
-After installing Simple Invoices and logging in for the first time, here's what you'll see and what to do next.
+After installing Spiggle Invoices and logging in for the first time, here's what you'll see and what to do next.
 
 ## Dashboard
 
@@ -34,7 +34,7 @@ The top navigation bar provides access to all modules:
 
 ## Roles & Permissions
 
-Simple Invoices supports multiple user roles:
+Spiggle Invoices supports multiple user roles:
 
 | Role | Description |
 |------|-------------|

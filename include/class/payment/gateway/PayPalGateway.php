@@ -60,7 +60,7 @@ class PayPalGateway extends AbstractGateway {
             'application_context' => [
                 'return_url' => $successUrl,
                 'cancel_url' => $cancelUrl,
-                'brand_name' => 'Simple Invoices',
+                'brand_name' => 'Spiggle Invoices',
                 'user_action' => 'PAY_NOW',
             ],
         ];

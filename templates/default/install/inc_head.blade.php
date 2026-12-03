@@ -5,9 +5,9 @@
 			<div class="text-center mb-4">
 				<a href="index.php?module=install&view=index" class="navbar-brand navbar-brand-autodark d-inline-flex flex-column align-items-center text-decoration-none">
 					@if(!empty($config->app?->logo))
-						<img src="{{ $config->app->logo }}" alt="{{ $config->app?->name ?? 'Simple Invoices' }}" class="mb-2" style="max-width: 280px; max-height: 56px; object-fit: contain;" />
+						<img src="{{ $config->app->logo }}" alt="{{ $config->app?->name ?? 'Spiggle Invoices' }}" class="mb-2" style="max-width: 280px; max-height: 56px; object-fit: contain;" />
 					@else
-						<img src="images/common/simple_invoices_logo.jpg" alt="{{ $config->app?->name ?? 'Simple Invoices' }}" class="mb-2" style="max-width: 280px;" />
+						<img src="images/common/logo.svg" alt="{{ $config->app?->name ?? 'Spiggle Invoices' }}" class="mb-2" style="max-width: 280px;" />
 					@endif
 					<span class="text-secondary small mt-1">{{ $LANG['installation'] ?? 'Installation' }}</span>
 				</a>

@@ -652,7 +652,7 @@ PRIMARY KEY  (`user_id`)) ENGINE = MYISAM DEFAULT CHARSET=utf8 COLLATE=utf8_unic
 
 
 	$patch['129']['name'] = "Fill user table with default values";
-	$patch['129']['patch'] = "INSERT INTO `".TB_PREFIX."users` (`user_id`, `user_email`, `user_name`, `user_group`, `user_domain`, `user_password`) VALUES (NULL, 'demo@simpleinvoices.org', 'demo', '1', '1', MD5('demo'))";
+	$patch['129']['patch'] = "INSERT INTO `".TB_PREFIX."users` (`user_id`, `user_email`, `user_name`, `user_group`, `user_domain`, `user_password`) VALUES (NULL, 'admin@localhost', 'demo', '1', '1', MD5('demo'))";
 	$patch['129']['date'] = "200709";
 
 	$patch['130']['name'] = "Create auth_challenges table";
@@ -1233,7 +1233,7 @@ PRIMARY KEY  (`user_id`)) ENGINE = MYISAM DEFAULT CHARSET=utf8 COLLATE=utf8_unic
     $patch['199']['name'] = "Update extensions table";
     $patch['199']['patch'] = "INSERT INTO ".TB_PREFIX."extensions (
 			`id`,`domain_id`,`name`,`description`,`enabled`)
-			VALUES ('1','1','core','Core part of Simple Invoices - always enabled','1');";
+			VALUES ('1','1','core','Core part of Spiggle Invoices - always enabled','1');";
     $patch['199']['date'] = "20090529";
 
     $patch['200']['name'] = "Update extensions table";
@@ -1480,19 +1480,19 @@ PRIMARY KEY ( `domain_id`, `id` )
     $patch['247']['patch'] = "update ".TB_PREFIX."custom_fields set domain_id = '1';";
     $patch['247']['date'] = "20100419";
 
-    $patch['248']['name'] = "Make Simple Invoices faster - add index";
+    $patch['248']['name'] = "Make Spiggle Invoices faster - add index";
     $patch['248']['patch'] = "ALTER TABLE `".TB_PREFIX."invoices` ADD INDEX(`domain_id`);";
     $patch['248']['date'] = "20100419";
 
-    $patch['249']['name'] = "Make Simple Invoices faster - add index";
+    $patch['249']['name'] = "Make Spiggle Invoices faster - add index";
     $patch['249']['patch'] = "ALTER TABLE `".TB_PREFIX."invoices` ADD INDEX(`biller_id`) ;";
     $patch['249']['date'] = "20100419";
 
-    $patch['250']['name'] = "Make Simple Invoices faster - add index";
+    $patch['250']['name'] = "Make Spiggle Invoices faster - add index";
     $patch['250']['patch'] = "ALTER TABLE `".TB_PREFIX."invoices` ADD INDEX(`customer_id`);";
     $patch['250']['date'] = "20100419";
 
-    $patch['251']['name'] = "Make Simple Invoices faster - add index";
+    $patch['251']['name'] = "Make Spiggle Invoices faster - add index";
     $patch['251']['patch'] = "ALTER TABLE `".TB_PREFIX."payment` ADD INDEX(`domain_id`);";
     $patch['251']['date'] = "20100419";
 
@@ -1590,11 +1590,11 @@ PRIMARY KEY ( `domain_id`, `id` )
 
 
 
-    $patch['270']['name'] = "Make Simple Invoices faster - add index";
+    $patch['270']['name'] = "Make Spiggle Invoices faster - add index";
     $patch['270']['patch'] = "ALTER TABLE `".TB_PREFIX."payment` ADD INDEX(`ac_inv_id`);";
     $patch['270']['date'] = "20100419";
 
-    $patch['271']['name'] = "Make Simple Invoices faster - add index";
+    $patch['271']['name'] = "Make Spiggle Invoices faster - add index";
     $patch['271']['patch'] = "ALTER TABLE `".TB_PREFIX."payment` ADD INDEX(`ac_amount`);";
     $patch['271']['date'] = "20100419";
 
@@ -1602,7 +1602,7 @@ PRIMARY KEY ( `domain_id`, `id` )
     $patch['272']['patch'] = "INSERT INTO ".TB_PREFIX."system_defaults (id, name ,value ,domain_id ,extension_id ) VALUES (NULL , 'large_dataset', '0', '1', '1');";
     $patch['272']['date'] = "20130313";
 
-    $patch['273']['name'] = "Make Simple Invoices faster - add index";
+    $patch['273']['name'] = "Make Spiggle Invoices faster - add index";
     $patch['273']['patch'] = "ALTER TABLE `".TB_PREFIX."invoice_items` ADD INDEX(`invoice_id`);";
     $patch['273']['date'] = "20130927";
 
@@ -3295,3 +3295,7 @@ PRIMARY KEY ( `domain_id`, `id` )
     $patch['385']['name'] = "si_payment: add missing denorm_currency_locale column (patch 366 follow-up) and rebuild denorm columns";
     $patch['385']['patch'] = "PHP: si_patch385_payment_locale_column_and_rebuild()";
     $patch['385']['date'] = "20260517";
+
+    $patch['386']['name'] = "Payment backends and invoice reminders";
+    $patch['386']['patch'] = "PHP: si_patch386_gateway_and_reminders()";
+    $patch['386']['date'] = "20261202";

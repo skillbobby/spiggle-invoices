@@ -1,12 +1,12 @@
 ---
 title: "PHP 8.1+ Upgrade Complete"
 published_at: 2026-04-15 14:00:00
-author: Simple Invoices Team
+author: Spiggle Invoices Team
 ---
 
 # PHP 8.1+ Upgrade Complete
 
-Simple Invoices now fully supports PHP 8.1, 8.2, 8.3, and 8.4. Here's what changed under the hood.
+Spiggle Invoices now fully supports PHP 8.1, 8.2, 8.3, and 8.4. Here's what changed under the hood.
 
 ## Key Upgrades
 

@@ -9,8 +9,8 @@
  * missing, allow the request through without a session so index.php can route
  * to module=install (otherwise login is required before routing runs).
  */
-$auth_exempt_api_views = ['paypal', 'cron'];
-$is_exempt_api = ($module === 'api' && in_array($view, $auth_exempt_api_views, true));
+$is_exempt_api = function_exists('si_request_is_public_payment')
+    && si_request_is_public_payment((string) $module, (string) $view);
 
 $installer_incomplete = !$install_tables_exists || !checkDataExists(1);
 

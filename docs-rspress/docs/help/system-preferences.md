@@ -1,6 +1,6 @@
 # System Preferences
 
-System Preferences control the global behavior of Simple Invoices.
+System Preferences control the global behavior of Spiggle Invoices.
 
 ## Access
 

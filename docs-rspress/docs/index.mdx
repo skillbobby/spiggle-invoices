@@ -2,12 +2,12 @@
 pageType: home
 link-rss: blog
 hero:
-  name: Simple Invoices
+  name: Spiggle Invoices
   text: Free, open-source invoicing since 2005
   tagline: Create and manage invoices, clients, and payments - web-based invoicing <mark style="background:#fef08a;padding:0 4px;border-radius:3px;">on your own server</mark>
   image:
     src: /hero-invoice.svg
-    alt: Simple Invoices interface
+    alt: Spiggle Invoices interface
   actions:
     - theme: brand
       text: Install
@@ -76,11 +76,11 @@ import { SiSqlite, SiMysql, SiPostgresql } from '@icons-pack/react-simple-icons'
       
         ```bash 
         # No database setup needed, run instantly
-        docker run -d --name simpleinvoices \
+        docker run -d --name spiggle-invoices \
           -p 8080:80 \
           -e DB_ENGINE=sqlite \
-          simpleinvoices/simpleinvoices:latest
-        # Full install guide -> https://simpleinvoices.org/guide/installation.html
+          spiggle-invoices/spiggle-invoices:latest
+        # Full install guide -> https://github.com/skillbobby/spiggle-invoices/guide/installation.html
         ```
 
       </Tab>
@@ -98,22 +98,22 @@ import { SiSqlite, SiMysql, SiPostgresql } from '@icons-pack/react-simple-icons'
         #Save as `docker-compose.yml` and run `docker compose up -d`:
         services:
           app:
-            image: simpleinvoices/simpleinvoices:latest
+            image: spiggle-invoices/spiggle-invoices:latest
             ports: ["8080:80"]
             environment:
               DB_ENGINE: mysql
               DB_HOST: db
-              DB_NAME: simpleinvoices
+              DB_NAME: spiggle-invoices
               DB_USER: si
               DB_PASSWORD: sipass
           db:
             image: mysql:8.0
             environment:
-              MYSQL_DATABASE: simpleinvoices
+              MYSQL_DATABASE: spiggle-invoices
               MYSQL_USER: si
               MYSQL_PASSWORD: sipass
               MYSQL_ROOT_PASSWORD: rootpass
-        # Full install guide -> https://simpleinvoices.org/guide/installation.html
+        # Full install guide -> https://github.com/skillbobby/spiggle-invoices/guide/installation.html
         ```
       </Tab>
       <Tab
@@ -130,21 +130,21 @@ import { SiSqlite, SiMysql, SiPostgresql } from '@icons-pack/react-simple-icons'
         # Save as `docker-compose.yml` and run `docker compose up -d`:
         services:
           app:
-            image: simpleinvoices/simpleinvoices:latest
+            image: spiggle-invoices/spiggle-invoices:latest
             ports: ["8080:80"]
             environment:
               DB_ENGINE: pgsql
               DB_HOST: db
-              DB_NAME: simpleinvoices
+              DB_NAME: spiggle-invoices
               DB_USER: si
               DB_PASSWORD: sipass
           db:
             image: postgres:16
             environment:
-              POSTGRES_DB: simpleinvoices
+              POSTGRES_DB: spiggle-invoices
               POSTGRES_USER: si
               POSTGRES_PASSWORD: sipass
-        # Full install guide -> https://simpleinvoices.org/guide/installation.html
+        # Full install guide -> https://github.com/skillbobby/spiggle-invoices/guide/installation.html
         ```
       </Tab>
     </Tabs>

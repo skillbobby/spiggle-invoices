@@ -1,4 +1,4 @@
--- Simple Invoices - PostgreSQL Schema
+-- Spiggle Invoices - PostgreSQL Schema
 -- Converted from MySQL structure; requires PostgreSQL 9.5+
 
 CREATE TABLE IF NOT EXISTS si_biller (

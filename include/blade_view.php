@@ -121,7 +121,7 @@ class BladeView
         if (!$bladePath) {
             $viewName = $this->pathToViewName($path);
             $msg = "Blade template not found: {$viewName} (looked for .blade.php from path: {$path})";
-            if (function_exists('simpleInvoicesError')) {
+            if (function_exists('spiggleInvoicesError')) {
                 trigger_error($msg, E_USER_WARNING);
             }
             return '<!-- ' . htmlspecialchars($msg) . ' -->';

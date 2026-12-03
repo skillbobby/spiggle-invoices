@@ -22,7 +22,7 @@ jobs:
         uses: docker/setup-buildx-action@v4
         with:
           driver: cloud
-          endpoint: "simpleinvoices/simpleinvoices-build"
+          endpoint: "spiggle-invoices/spiggle-invoices-build"
       - name: Build and push
         uses: docker/build-push-action@v7
         with:

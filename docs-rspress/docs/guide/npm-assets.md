@@ -1,6 +1,6 @@
 # NPM & Frontend Assets
 
-Simple Invoices uses **npm** (Node Package Manager) to manage frontend vendor libraries: CSS frameworks, JavaScript components, icons, and fonts. This replaces the previous approach of loading these assets from external CDNs (jsDelivr, Google Fonts).
+Spiggle Invoices uses **npm** (Node Package Manager) to manage frontend vendor libraries: CSS frameworks, JavaScript components, icons, and fonts. This replaces the previous approach of loading these assets from external CDNs (jsDelivr, Google Fonts).
 
 ## What npm manages
 
@@ -129,7 +129,7 @@ This means:
 - When `package.json` changes, rebuild the image:
 
 ```bash
-docker compose build --no-cache simpleinvoices
+docker compose build --no-cache spiggle-invoices
 docker compose up -d
 ```
 
@@ -174,5 +174,5 @@ Run `npm run copy-assets`: the vendor directory may have stale files.
 
 Clear Docker's build cache:
 ```bash
-docker compose build --no-cache simpleinvoices
+docker compose build --no-cache spiggle-invoices
 ```

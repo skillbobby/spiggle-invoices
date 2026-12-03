@@ -1,6 +1,6 @@
 # Multi-Language Support
 
-Simple Invoices is available in **41+ languages**, making it truly international. Every label, button, and message can appear in your customer's native language.
+Spiggle Invoices is available in **41+ languages**, making it truly international. Every label, button, and message can appear in your customer's native language.
 
 ## How It Works
 

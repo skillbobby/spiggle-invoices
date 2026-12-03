@@ -74,9 +74,9 @@ function gatewayRecordPayment(
             if ($biller && !empty($biller['email'])) {
                 $email = new email();
                 $email->to      = $biller['email'];
-                $email->from    = 'simpleinvoices@localhost.localdomain';
+                $email->from    = 'invoices@localhost.localdomain';
                 $email->subject = $paymentTypeName . ' Payment Received - Invoice #' . ($invoice['index_id'] ?? $invoiceId);
-                $email->notes   = "A {$paymentTypeName} payment was recorded in Simple Invoices.\n\n"
+                $email->notes   = "A {$paymentTypeName} payment was recorded in Spiggle Invoices.\n\n"
                     . "Invoice: " . ($invoice['index_id'] ?? $invoiceId) . "\n"
                     . "Amount: " . number_format($amount, 2) . "\n"
                     . "Reference: " . $onlinePaymentId . "\n"

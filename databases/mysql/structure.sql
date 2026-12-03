@@ -463,5 +463,25 @@ CREATE TABLE IF NOT EXISTS `si_user_role` (
   UNIQUE KEY `name` (`name`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+CREATE TABLE IF NOT EXISTS `si_biller_gateway` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `domain_id` int(11) NOT NULL,
+  `biller_id` int(11) NOT NULL,
+  `gateway` varchar(64) NOT NULL,
+  `config_json` text,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `biller_gateway` (`domain_id`, `biller_id`, `gateway`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS `si_invoice_reminder` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `domain_id` int(11) NOT NULL,
+  `invoice_id` int(11) NOT NULL,
+  `kind` varchar(16) NOT NULL,
+  `sent_on` date NOT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `reminder_once` (`domain_id`, `invoice_id`, `kind`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 SET character_set_client = @saved_cs_client;
 SET collation_database   = @saved_col_client;

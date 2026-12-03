@@ -13,12 +13,12 @@
         $tmp_lang_view = $LANG['title_view_'.$view] ?? $LANG[$view] ?? $view;
     @endphp
     @stack('hook_head_start')
-    <title>{{ $tmp_lang_module }} : {{ $tmp_lang_view }} - {{ $config->app?->name ?? ($LANG['simple_invoices'] ?? '') }}</title>
+    <title>{{ $tmp_lang_module }} : {{ $tmp_lang_view }} - {{ $config->app?->name ?? ($LANG['spiggle_invoices'] ?? '') }}</title>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
     <meta name="robots" content="noindex, nofollow" />
-    <link rel="shortcut icon" href="{{ $siUrl }}/images/common/favicon.ico" />
+    <link rel="shortcut icon" href="{{ $siUrl }}/images/common/favicon.svg" />
     <link rel="stylesheet" href="{{ $siUrl }}/templates/default/vendor/inter/inter.css" />
     <link rel="stylesheet" href="{{ $siUrl }}/templates/default/vendor/tabler-core/tabler.min.css" />
     <link rel="stylesheet" href="{{ $siUrl }}/templates/default/vendor/tabler-icons/tabler-icons.min.css" />

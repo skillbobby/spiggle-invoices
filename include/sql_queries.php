@@ -28,7 +28,7 @@ function db_connector() {
 
 	if(!defined('PDO::MYSQL_ATTR_INIT_COMMAND') AND $pdoAdapter == "mysql" AND $config->database->utf8 == true)
 	{
-        simpleInvoicesError("PDO::mysql_attr");
+        spiggleInvoicesError("PDO::mysql_attr");
 	}
 
 	try
@@ -88,7 +88,7 @@ function db_connector() {
 	}
 	catch( PDOException $exception )
 	{
-		simpleInvoicesError("dbConnection",$exception->getMessage());
+		spiggleInvoicesError("dbConnection",$exception->getMessage());
 		die($exception->getMessage());
 	}
 
@@ -4122,6 +4122,8 @@ function run_sql_patch($id, $patch) {
             si_patch384_denorm_index_id();
         } elseif ((int) $id === 385) {
             si_patch385_payment_locale_column_and_rebuild();
+        } elseif ((int) $id === 386) {
+            si_patch386_gateway_and_reminders();
         } else {
             if (!empty($patch['patch'])) {
                 dbQuery($patch['patch']);
@@ -4548,3 +4550,55 @@ EOD;
 }
 
 // end of db query functions moved from functions.php on 2013-10-28
+
+/**
+ * Extra payment backends (Polar and anything added later) and reminder log.
+ * Fresh installs already have these tables in databases/mysql/structure.sql.
+ */
+function si_patch386_gateway_and_reminders(): void {
+    global $db_server;
+    $gateway = TB_PREFIX . 'biller_gateway';
+    $reminder = TB_PREFIX . 'invoice_reminder';
+    if (!checkTableExists($gateway)) {
+        if ($db_server === 'pgsql') {
+            dbQuery("CREATE TABLE IF NOT EXISTS {$gateway} (
+                id SERIAL PRIMARY KEY,
+                domain_id INTEGER NOT NULL,
+                biller_id INTEGER NOT NULL,
+                gateway VARCHAR(64) NOT NULL,
+                config_json TEXT,
+                UNIQUE (domain_id, biller_id, gateway)
+            )");
+        } else {
+            dbQuery("CREATE TABLE IF NOT EXISTS {$gateway} (
+                id INTEGER NOT NULL PRIMARY KEY AUTO_INCREMENT,
+                domain_id INTEGER NOT NULL,
+                biller_id INTEGER NOT NULL,
+                gateway VARCHAR(64) NOT NULL,
+                config_json TEXT,
+                UNIQUE KEY biller_gateway (domain_id, biller_id, gateway)
+            )");
+        }
+    }
+    if (!checkTableExists($reminder)) {
+        if ($db_server === 'pgsql') {
+            dbQuery("CREATE TABLE IF NOT EXISTS {$reminder} (
+                id SERIAL PRIMARY KEY,
+                domain_id INTEGER NOT NULL,
+                invoice_id INTEGER NOT NULL,
+                kind VARCHAR(16) NOT NULL,
+                sent_on DATE NOT NULL,
+                UNIQUE (domain_id, invoice_id, kind)
+            )");
+        } else {
+            dbQuery("CREATE TABLE IF NOT EXISTS {$reminder} (
+                id INTEGER NOT NULL PRIMARY KEY AUTO_INCREMENT,
+                domain_id INTEGER NOT NULL,
+                invoice_id INTEGER NOT NULL,
+                kind VARCHAR(16) NOT NULL,
+                sent_on DATE NOT NULL,
+                UNIQUE KEY reminder_once (domain_id, invoice_id, kind)
+            )");
+        }
+    }
+}

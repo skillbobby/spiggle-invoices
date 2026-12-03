@@ -1,6 +1,6 @@
 # Custom Fields
 
-Custom fields allow you to add your own data fields to invoices and other entities beyond the standard fields provided by Simple Invoices.
+Custom fields allow you to add your own data fields to invoices and other entities beyond the standard fields provided by Spiggle Invoices.
 
 ## Overview
 

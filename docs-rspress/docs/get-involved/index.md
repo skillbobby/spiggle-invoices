@@ -1,17 +1,17 @@
 # Get Involved
 
-Simple Invoices is **free and open-source** (GPLv3). We welcome contributions of all kinds: code, translations, documentation, testing, and community support.
+Spiggle Invoices is **free and open-source** (GPLv3). We welcome contributions of all kinds: code, translations, documentation, testing, and community support.
 
 ## Where We Are
 
-Simple Invoices is hosted on **four platforms**. You can browse the code, submit issues, open pull requests, and contribute on whichever platform you prefer: they all mirror the same codebase.
+Spiggle Invoices is hosted on **four platforms**. You can browse the code, submit issues, open pull requests, and contribute on whichever platform you prefer: they all mirror the same codebase.
 
 | Platform | URL |
 |----------|-----|
-| **GitHub** | [github.com/simpleinvoices/simpleinvoices](https://github.com/simpleinvoices/simpleinvoices) |
-| **Codeberg** | [codeberg.org/simpleinvoices](https://codeberg.org/simpleinvoices) |
-| **SourceHut** | [sr.ht/~simpleinvoices](https://sr.ht/~simpleinvoices) |
-| **Self-hosted (Forgejo)** | [git.simpleinvoices.org](https://git.simpleinvoices.org) |
+| **GitHub** | [github.com/skillbobby/spiggle-invoices](https://github.com/skillbobby/spiggle-invoices) |
+| **Codeberg** | [codeberg.org/spiggle-invoices](https://github.com/skillbobby/spiggle-invoices) |
+| **SourceHut** | [sr.ht/~spiggle-invoices](https://github.com/skillbobby/spiggle-invoices) |
+| **Self-hosted (Forgejo)** | [git.github.com/skillbobby/spiggle-invoices](https://git.github.com/skillbobby/spiggle-invoices) |
 
 Issues, pull requests, and discussions are welcome on any platform. Use the one that aligns with your workflow and values.
 
@@ -19,7 +19,7 @@ Issues, pull requests, and discussions are welcome on any platform. Use the one 
 
 ### 🌐 Update Translations
 
-Simple Invoices supports **41+ languages** and always needs help keeping translations up to date. No coding required: just your language skills.
+Spiggle Invoices supports **41+ languages** and always needs help keeping translations up to date. No coding required: just your language skills.
 
 1. Find the translation files in `lang/[language_code]/lang.php`
 2. Look for untranslated strings (marked with `//0` comments)
@@ -71,7 +71,7 @@ docs-rspress/docs/
 
 No setup required. Just edit Markdown files right in your browser:
 
-1. Go to any of our repositories: [GitHub](https://github.com/simpleinvoices/simpleinvoices), [Codeberg](https://codeberg.org/simpleinvoices), [SourceHut](https://sr.ht/~simpleinvoices), or [Forgejo](https://git.simpleinvoices.org)
+1. Go to any of our repositories: [GitHub](https://github.com/skillbobby/spiggle-invoices), [Codeberg](https://github.com/skillbobby/spiggle-invoices), [SourceHut](https://github.com/skillbobby/spiggle-invoices), or [Forgejo](https://git.github.com/skillbobby/spiggle-invoices)
 2. Navigate to `docs-rspress/docs/` and find the page you want to update
 3. Click **Edit** (or the pencil icon), make your changes, and submit a pull request
 
@@ -81,8 +81,8 @@ Preview your changes before submitting:
 
 ```bash
 # Clone the repo
-git clone https://github.com/simpleinvoices/simpleinvoices.git
-cd simpleinvoices/docs-rspress
+git clone https://github.com/skillbobby/spiggle-invoices.git
+cd spiggle-invoices/docs-rspress
 
 # Install dependencies
 npm install
@@ -122,7 +122,7 @@ Changes to docs are reviewed and merged like code changes: submit a PR on whiche
 
 ### 🧪 Test New Releases
 
-Help make Simple Invoices more stable by testing on different setups:
+Help make Spiggle Invoices more stable by testing on different setups:
 
 - **Devices**: Desktop, tablet, mobile. Report layout or usability issues.
 - **Browsers**: Chrome, Firefox, Safari, Edge.

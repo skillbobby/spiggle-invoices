@@ -1,6 +1,6 @@
 # Web-Based & Mobile Friendly
 
-Simple Invoices is a **web application**: access it from any device with a browser. No app installation required.
+Spiggle Invoices is a **web application**: access it from any device with a browser. No app installation required.
 
 ## Web-Based Architecture
 

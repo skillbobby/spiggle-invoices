@@ -1,6 +1,6 @@
 # Email Settings
 
-Configure Simple Invoices to send emails directly to your customers.
+Configure Spiggle Invoices to send emails directly to your customers.
 
 ## SMTP Configuration
 

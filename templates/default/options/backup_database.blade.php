@@ -410,8 +410,8 @@ function modalDownload(type) {
 		+ ('0'+today.getMinutes()).slice(-2)
 		+ ('0'+today.getSeconds()).slice(-2);
 	var filename = type === 'sql'
-		? 'simple_invoices_backup_' + stamp + '.sql'
-		: 'simple_invoices_data_'   + stamp + '.json';
+		? 'spiggle_invoices_backup_' + stamp + '.sql'
+		: 'spiggle_invoices_data_'   + stamp + '.json';
 	var mime = type === 'sql' ? 'application/octet-stream' : 'application/json';
 	var blob = new Blob([text], { type: mime });
 	var url  = URL.createObjectURL(blob);

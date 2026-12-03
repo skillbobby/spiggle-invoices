@@ -62,7 +62,7 @@ if (!isset($config->extension) || !$config->extension) {
 // Core includes - order matters; mirrors init.php
 // ---------------------------------------------------------------------------
 
-// htmlsafe(), simpleInvoicesError(), filenameEscape() - used by sql_queries.php
+// htmlsafe(), spiggleInvoicesError(), filenameEscape() - used by sql_queries.php
 include_once './include/init_pre.php';
 include_once './include/functions.php';
 

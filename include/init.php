@@ -32,13 +32,14 @@ $auth_session = new LegacyAuthSession('SI_Auth');
 #ini_set('display_errors',true);
 
 include_once('./include/functions.php');
+require_once('./include/payment_gateways.php');
 include_once('./include/report_chart_guard.php');
 
 //ob_start('addCSRFProtection');
 
 if (!is_writable('./tmp')) {
     
-   simpleInvoicesError('notWriteable','directory','./tmp');
+   spiggleInvoicesError('notWriteable','directory','./tmp');
 }
 
 /*
@@ -47,12 +48,12 @@ if (!is_writable('./tmp')) {
 	$logFile = "./tmp/log/si.log";
 	if (!is_file($logFile))
 	{
-		$createLogFile = fopen($logFile, 'w') or die(simpleInvoicesError('notWriteable','folder','tmp/log'));
+		$createLogFile = fopen($logFile, 'w') or die(spiggleInvoicesError('notWriteable','folder','tmp/log'));
 		fclose($createLogFile);
 	}
 	if (!is_writable($logFile)) {
 		
-	   simpleInvoicesError('notWriteable','file',$logFile);
+	   spiggleInvoicesError('notWriteable','file',$logFile);
 	}
 	include_once('./include/class/LegacyLogger.php');
 	$logger = new LegacyLogger($logFile);
@@ -62,7 +63,7 @@ if (!is_writable('./tmp')) {
 
 if (!is_writable('./tmp/cache')) {
     
-   simpleInvoicesError('notWriteable','file','./tmp/cache');
+   spiggleInvoicesError('notWriteable','file','./tmp/cache');
 }
 
 $bladeViewPaths = array(
@@ -76,11 +77,11 @@ $bladeViewPaths = array(
 );
 $bladeCachePath = './tmp/cache';
 if (!is_writable($bladeCachePath)) {
-	simpleInvoicesError("notWriteable", 'folder', $bladeCachePath);
+	spiggleInvoicesError("notWriteable", 'folder', $bladeCachePath);
 }
 
 if (!class_exists('Jenssegers\Blade\Blade')) {
-	simpleInvoicesError('notWriteable', 'library', 'jenssegers/blade (run: composer update)');
+	spiggleInvoicesError('notWriteable', 'library', 'jenssegers/blade (run: composer update)');
 }
 require_once(__DIR__ . '/blade_view.php');
 /**
@@ -176,7 +177,7 @@ if (!isset($config->extension) || !$config->extension)
 			'id' => 0,
 			'domain_id' => 0,
 			'name' => 'core',
-			'description' => 'Core part of Simple Invoices - always enabled',
+			'description' => 'Core part of Spiggle Invoices - always enabled',
 			'enabled' => '1'
 		)]);
 }

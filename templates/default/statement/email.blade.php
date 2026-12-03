@@ -12,7 +12,7 @@
 *	 GPL v2 or above
 *
 * Website:
-*	http://www.simpleinvoices.org
+*	https://github.com/skillbobby/spiggle-invoices
 */ --}}
 @if(get('stage') == 1 )
 

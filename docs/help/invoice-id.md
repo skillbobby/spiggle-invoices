@@ -1,6 +1,6 @@
 # Invoice ID
 
-The Invoice ID is **automatically generated** by Simple Invoices when you save an invoice. It is made up of three parts combined together:
+The Invoice ID is **automatically generated** by Spiggle Invoices when you save an invoice. It is made up of three parts combined together:
 
 ```
 [Biller Prefix] + [Preference Prefix] + [Auto-incrementing Number]

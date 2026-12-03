@@ -28,7 +28,7 @@ Accept payments directly through your invoices with integrated support for **9 p
 1. Customer receives invoice via email or portal
 2. Clicks the payment link or button for their preferred gateway
 3. Completes payment on the gateway's secure page
-4. Simple Invoices records the payment and marks the invoice as paid
+4. Spiggle Invoices records the payment and marks the invoice as paid
 
 ## Multi-Gateway Per Invoice
 

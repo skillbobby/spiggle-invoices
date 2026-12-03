@@ -13,7 +13,7 @@
 *	 GPL v2 or above
 *
 * Website:
-* 	http://www.simpleinvoices.org
+* 	https://github.com/skillbobby/spiggle-invoices
 */
 //stop the direct browsing to this file - let index.php handle which files get displayed
 checkLogin();

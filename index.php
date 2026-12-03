@@ -2,7 +2,7 @@
 
 /*
 * Script: index.php
-* 	Main controller file for Simple Invoices
+* 	Main controller file for Spiggle Invoices
 *
 * License:
 *	 GPL v3 or above

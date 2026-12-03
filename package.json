@@ -1,7 +1,7 @@
 {
-  "name": "simpleinvoices-assets",
+  "name": "spiggle-invoices-assets",
   "private": true,
-  "description": "Vendor frontend assets for Simple Invoices",
+  "description": "Vendor frontend assets for Spiggle Invoices",
   "scripts": {
     "copy-assets": "node scripts/copy-assets.js",
     "build-docs": "cd docs-rspress && npm install && npm run build",

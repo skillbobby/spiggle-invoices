@@ -102,7 +102,7 @@
             "id": "1",
             "domain_id": "0",
             "name": "core",
-            "description": "Core part of Simple Invoices - always enabled",
+            "description": "Core part of Spiggle Invoices - always enabled",
             "enabled": "1"
         }
     ],
@@ -2981,13 +2981,13 @@
     "si_user": [
         {
             "id": "1",
-            "email": "demo@simpleinvoices.org",
+            "email": "admin@localhost",
             "role_id": "1",
             "domain_id": "DOMAIN-ID",
             "password": "$2y$12$prV4Dpbb4ukkI4IeCnEMAu75HdxwuRNpN/G/V2eDdrva2esCLqqCq",
             "enabled": "1",
             "user_id": "0",
-            "auth_staff_email": "demo@simpleinvoices.org"
+            "auth_staff_email": "admin@localhost"
         }
     ],
     "si_user_domain": [

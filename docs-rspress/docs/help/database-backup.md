@@ -1,6 +1,6 @@
 # Database Backup
 
-The Database Backup page provides two export formats for backing up your Simple Invoices data.
+The Database Backup page provides two export formats for backing up your Spiggle Invoices data.
 
 ## SQL Backup
 

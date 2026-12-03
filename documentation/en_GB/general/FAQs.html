@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>SimpleInvoices - FAQs</title>
+  <title>SpiggleInvoices - FAQs</title>
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
   <link rel="stylesheet" href="../../../templates/default/css/main.css">
   <link rel="stylesheet" href="../../../templates/default/css/info.css">
@@ -14,7 +14,7 @@
   </div>
   <div class="si_toolbar_top_left">
     <dl>
-      <dt><a class="intro" href="#faqs-what">What is SimpleInvoices?</a></dt>
+      <dt><a class="intro" href="#faqs-what">What is SpiggleInvoices?</a></dt>
       <dt><a class="intro" href="#faqs-need">What do i need to start invoicings?</a></dt>
       <dt><a class="intro" href="#faqs-how">How do I create invoices?</a></dt>
       <dt><a class="intro" href="#faqs-clone">How do I set up a default invoice for a customer?</a></dt>
@@ -23,12 +23,12 @@
       <dt><a class="intro" href="#cron">Recurrence (aka cron)</a></dt>
     </dl>
     <br>
-    <a class="hook" id="faqs-what"><b>What is SimpleInvoices?</b></a>&nbsp;<a href="#top"><i>(top)</i></a>
-      <p>SimpleInvoices is a basic invoicing system designed with
+    <a class="hook" id="faqs-what"><b>What is SpiggleInvoices?</b></a>&nbsp;<a href="#top"><i>(top)</i></a>
+      <p>SpiggleInvoices is a basic invoicing system designed with
       simplicity and functionality in mind. It caters to the needs of small organizations and home users. For more information please
-      refer to the SimpleInvoices website <a href="http://www.simpleinvoices.org">http://www.simpleinvoices.org</a>.</p>
+      refer to the SpiggleInvoices website <a href="https://github.com/skillbobby/spiggle-invoices">https://github.com/skillbobby/spiggle-invoices</a>.</p>
     <a class="hook" id="faqs-need"><b>What do I need to start invoicing?</b></a>&nbsp;<a href="#top"><i>(top)</i></a>
-      <p>Once you've installed SimpleInvoices (refer to Installation
+      <p>Once you've installed SpiggleInvoices (refer to Installation
         documentation for more info), all you need to do is enter a <b>Biller</b> (normally your organization) and a <b>Customer</b>
         (the person your are invoicing). Once this set up is complete, you can create an invoice. However, if you are invoicing products
         sold, you also need to enter a <b>Product</b> record.</p>
@@ -55,7 +55,7 @@
       <p>Note: If you click the icon to create a default invoice for a customer that has not been assigned a default invoice to clone, an empty
         invoice will be presented for you to change and save; or to cancel if needed.</p>
     <a class="hook" id="faqs-types"><b>What are the different invoice types?</b></a>&nbsp;<a href="#top"><i>(top)</i></a>
-      <p>In SimpleInvoices there are three types of invoices available:</p>
+      <p>In SpiggleInvoices there are three types of invoices available:</p>
       <ul>
         <li><b>Total Invoice</b>: Think an invoice from a plumber that lists the actions and then has one price, associated
           taxes and a total.</li>
@@ -100,11 +100,11 @@
       <h3>Run the recurrence:</h3>
       <ol>
         <li>Schedule a recurrence action using <b>cron</b>, <b>webcron</b> (like https://www.easycron.com) or <b>cpanel cron</b>.</li>
-        <li>Add a new cron job that once a day, week, month, etc. executes a SimpleInvoices <b>api-cron</b> command.
+        <li>Add a new cron job that once a day, week, month, etc. executes a SpiggleInvoices <b>api-cron</b> command.
           The form the command will take can vary depending on your host requirements. The example below use
           <b>curl</b> to submit the URL.
           <dl>
-            <dt style="font-family: courier,terminal;">curl "http://yourserver.com/{simple-invoices-folder}/index.php?module=api&amp;view=cron"</dt>
+            <dt style="font-family: courier,terminal;">curl "http://yourserver.com/{spiggle-invoices-folder}/index.php?module=api&amp;view=cron"</dt>
             <dd>&nbsp;</dd>
             <dd>For example, to run the command at 1AM each day, the entry would look like:</dd>
           	<dd style="font-family: courier,terminal;">0 1 * * * curl "http://invoice.mywebsite.com/index.php?module=api&amp;view=cron" &gt;/dev/null 2&gt;&amp;1</dd>
@@ -117,7 +117,7 @@
         </li>
       </ol>
     </div>
-    <h2>Sample Apache configuration file in debian (/etc/apache2/sites-available/simpleinvoices[.conf])</h2>
+    <h2>Sample Apache configuration file in debian (/etc/apache2/sites-available/spiggle-invoices[.conf])</h2>
     <dl>
       <dd style="font-family: courier, terminal;">
 ServerAdmin webmaster@localhost<br>
@@ -134,14 +134,14 @@ ServerTokens Prod<br>
 <br>
 &lt;VirtualHost *:80&gt;<br>
 <br>
-DocumentRoot /var/www/simpleinvoices<br>
+DocumentRoot /var/www/spiggle-invoices<br>
 <br>
 &lt;Directory /&gt;<br>
     Options FollowSymLinks<br>
     AllowOverride None<br>
 &lt;/Directory&gt;<br>
 <br>
-&lt;Directory /var/www/simpleinvoices&gt;<br>
+&lt;Directory /var/www/spiggle-invoices&gt;<br>
     Options FollowSymLinks MultiViews<br>
     AllowOverride None<br>
     Order allow,deny<br>
@@ -156,12 +156,12 @@ DocumentRoot /var/www/simpleinvoices<br>
     RewriteRule ^/?([a-zA-Z0-9_]+)-([a-zA-Z0-9_]+)$ index.php?module=$1&amp;view=$2 [L]<br>
 &lt;/Directory&gt;<br>
 <br>
-&lt;Directory /var/www/simpleinvoices/tmp&gt;<br>
+&lt;Directory /var/www/spiggle-invoices/tmp&gt;<br>
     Order Deny,Allow<br>
     Deny from All<br>
 &lt;/Directory&gt;<br>
 <br>
-&lt;Directory /var/www/simpleinvoices/config&gt;<br>
+&lt;Directory /var/www/spiggle-invoices/config&gt;<br>
     Order Deny,Allow<br>
     Deny from All<br>
 &lt;/Directory&gt;<br>

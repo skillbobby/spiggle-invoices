@@ -13,7 +13,7 @@
 *	 GPL v2 or above
 *
 * Website:
-* 	http://www.simpleinvoices.org
+* 	https://github.com/skillbobby/spiggle-invoices
  */
 //stop the direct browsing to this file - let index.php handle which files get displayed
 checkLogin();
@@ -85,11 +85,11 @@ if($sth != null) {
 	echo "<tr><td>&nbsp;Invoice Number&nbsp;</td><td>&nbsp;Date</td><td>&nbsp;Biller</td><td>&nbsp;Customer</td><td>&nbsp;Type</td></tr>";
 	while($res = $sth->fetch()) {
 		echo "<tr>";
-		echo "<td>&nbsp;<a href='index.php?module=invoices&view=quick_view&invoice=$res['invoice']'>$res['invoice']</a></td>
-		<td>&nbsp; $res['date'] &nbsp;</td>
-		<td>&nbsp; $res['biller'] &nbsp;</td>
-		<td>&nbsp; $res['customer'] &nbsp;</td>
-		<td>&nbsp; $res['type'] &nbsp;</td>";
+		echo "<td>&nbsp;<a href='index.php?module=invoices&view=quick_view&invoice=" . htmlspecialchars((string) $res['invoice'], ENT_QUOTES) . "'>" . htmlspecialchars((string) $res['invoice'], ENT_QUOTES) . "</a></td>
+		<td>&nbsp; " . htmlspecialchars((string) $res['date'], ENT_QUOTES) . " &nbsp;</td>
+		<td>&nbsp; " . htmlspecialchars((string) $res['biller'], ENT_QUOTES) . " &nbsp;</td>
+		<td>&nbsp; " . htmlspecialchars((string) $res['customer'], ENT_QUOTES) . " &nbsp;</td>
+		<td>&nbsp; " . htmlspecialchars((string) $res['type'], ENT_QUOTES) . " &nbsp;</td>";
 		echo "</tr>";
 	}
 	echo "</table>";

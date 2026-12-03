@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-Simple Invoices is a PHP-based web application for invoice management that has been running since 2005. It's a traditional LAMP stack application using PHP with the Zend Framework v1.11, MySQL database, and **Laravel Blade** for UI templates (via `jenssegers/blade` and `include/blade_view.php`).
+Spiggle Invoices is a PHP-based web application for invoice management that has been running since 2005. It's a traditional LAMP stack application using PHP with the Zend Framework v1.11, MySQL database, and **Laravel Blade** for UI templates (via `jenssegers/blade` and `include/blade_view.php`).
 
 ## Architecture
 
@@ -63,7 +63,7 @@ The application uses a modular architecture where each feature is organized in `
 - **Previous limitation**: Original ZF1 and PHPMailer 5.2.x were limited to older PHP versions
 
 ### Database Operations
-- Schema files: `databases/mysql/Full_Simple_Invoices.sql` (complete) or `structure.sql` (schema only)
+- Schema files: `databases/mysql/Full_Spiggle_Invoices.sql` (complete) or `structure.sql` (schema only)
 - Sample data: `databases/json/sample_data.json` and `essential_data.json`
 - ERD available: `databases/mysql/SI_Schema_2013.1.beta.5.1_PKFK.png`
 

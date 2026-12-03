@@ -1,5 +1,5 @@
 #!/bin/bash
-# One-time Garage S3 setup for Simple Invoices
+# One-time Garage S3 setup for Spiggle Invoices
 # Run after: docker compose -f docker-compose.yml -f docker-compose.s3.yml up -d
 set -euo pipefail
 

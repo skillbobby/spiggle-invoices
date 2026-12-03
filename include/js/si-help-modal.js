@@ -148,7 +148,7 @@
         help_invoice_create:        '/guide/invoices',
 
         // Top-level pages
-        help_simple_invoices:       '/',
+        help_spiggle_invoices:       '/',
         help_si_help:               '/help/index',
         help_other_queries:         '/help/index',
         help_blog:                  '/',

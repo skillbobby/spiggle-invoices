@@ -384,6 +384,7 @@ class cron {
                             #$attachment = file_get_contents('./tmp/cache/' . $pdf_file_name);
                             $email = new email();
                             $email -> domain_id = $domain_id;
+                            $email -> id = $invoice['id'];
                             $email -> format = 'cron_invoice';
 
                                 $email_body = new email_body();
@@ -446,13 +447,22 @@ class cron {
         $email = new email();
         $email -> format = 'cron';
         #$email -> notes = $return;
-        $email -> from = "simpleinvoices@localhost";
-        $email -> from_friendly = "Simple Invoices - Cron";
-        $email -> to = "simpleinvoices@localhost";
+        $email -> from = "invoices@localhost";
+        $email -> from_friendly = "Spiggle Invoices - Cron";
+        $email -> to = "invoices@localhost";
         #$email -> bcc = $_POST['email_bcc'];
-        $email -> subject = "Cron for Simple Invoices has been run for today:";
+        $email -> subject = "Cron for Spiggle Invoices has been run for today:";
         $email -> send ();
     */
+
+        try {
+            $reminded = reminders::run();
+            if ($reminded !== []) {
+                $return['reminders'] = implode(', ', $reminded);
+            }
+        } catch (Throwable $e) {
+            $return['reminders'] = 'Reminders did not run: ' . $e->getMessage();
+        }
 
         return $return;
         

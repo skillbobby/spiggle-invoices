@@ -6,7 +6,7 @@
   "installation-manual",
   "npm-assets",
   { "type": "divider", "dashed": true },
-  { "type": "section-header", "label": "Using Simple Invoices" },
+  { "type": "section-header", "label": "Using Spiggle Invoices" },
   "first-run",
   "invoices",
   "payments",

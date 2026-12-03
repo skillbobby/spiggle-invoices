@@ -1,6 +1,6 @@
 # Multi-Database Support
 
-Simple Invoices supports four database engines. Choose the one that fits your infrastructure.
+Spiggle Invoices supports four database engines. Choose the one that fits your infrastructure.
 
 ## Supported Databases
 
@@ -20,7 +20,7 @@ SQLite requires **no database server**: the entire database is a single file. Pe
 - Portable setups (copy the `.sqlite` file to migrate)
 - Docker development environments
 
-Enable SQLite by setting `database=sqlite` in `config/config.php`. The database file lives at `databases/sqlite/simpleinvoices.sqlite`.
+Enable SQLite by setting `database=sqlite` in `config/config.php`. The database file lives at `databases/sqlite/spiggle-invoices.sqlite`.
 
 ## Switching Databases
 
@@ -29,7 +29,7 @@ Schema files are provided for each engine:
 ```
 databases/
 ├── mysql/
-│   ├── Full_Simple_Invoices.sql
+│   ├── Full_Spiggle_Invoices.sql
 │   └── structure.sql
 ├── postgresql/
 │   └── structure.sql

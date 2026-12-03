@@ -158,7 +158,7 @@ CREATE TABLE IF NOT EXISTS `si_extensions` (
 ) ENGINE=MyISAM;
 
 INSERT INTO `si_extensions` (`id`, `domain_id`, `name`, `description`, `enabled`) VALUES
- (1, 0, 'core', 'Core part of Simple Invoices - always enabled', '1');
+ (1, 0, 'core', 'Core part of Spiggle Invoices - always enabled', '1');
 
 CREATE TABLE IF NOT EXISTS `si_global_config` (
   `name` varchar(64) NOT NULL,
@@ -900,7 +900,7 @@ CREATE TABLE IF NOT EXISTS `si_user` (
 ) ENGINE=MyISAM;
 
 INSERT INTO `si_user` (`id`, `email`, `role_id`, `domain_id`, `password`, `enabled`, `user_id`, `auth_staff_email`, `auth_customer_key`) VALUES
- (1, 'demo@simpleinvoices.org', 1, 1, '$2y$12$prV4Dpbb4ukkI4IeCnEMAu75HdxwuRNpN/G/V2eDdrva2esCLqqCq', 1, 0, 'demo@simpleinvoices.org', NULL);
+ (1, 'admin@localhost', 1, 1, '$2y$12$prV4Dpbb4ukkI4IeCnEMAu75HdxwuRNpN/G/V2eDdrva2esCLqqCq', 1, 0, 'admin@localhost', NULL);
 
 CREATE TABLE IF NOT EXISTS `si_user_domain` (
   `id` int(11) NOT NULL AUTO_INCREMENT,

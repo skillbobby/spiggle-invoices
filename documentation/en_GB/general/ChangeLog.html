@@ -1,7 +1,7 @@
 <html>
 <head>
 <title>
-Simple Invoices - Changelog
+Spiggle Invoices - Changelog
 </title>
 </head>
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
@@ -42,11 +42,11 @@ Simple Invoices - Changelog
 <ul><li>NR +1 2008-02
 	<ul>
 		<li>Favicon.ico added</li>
-		<li>Port removed from the PDF url code as HTTP_HOST was already returning the port - Refer: http://simpleinvoices.org/forum/topic-post2339.html#post2339</li>
+		<li>Port removed from the PDF url code as HTTP_HOST was already returning the port - Refer: https://github.com/skillbobby/spiggle-invoices/forum/topic-post2339.html#post2339</li>
 		<li>Quick view page - Customer accounts section now calculting corrently</li>
 		<li>Slovak translation added</li>
 		<li>Latvian translation added</li>
-		<li>Reports on WAMP problem fixed - http://simpleinvoices.org/forum/topic-449.html</li>
+		<li>Reports on WAMP problem fixed - https://github.com/skillbobby/spiggle-invoices/forum/topic-449.html</li>
 		<li>DB Upgrade SQL Patcher extra text output error and html syntax errors fixed </li>
 		<li>Enabled Gross Total in Export formats too.</li>
 		<li>Norwegian, Slovenian, Danish lang.php corrected by removing leading hex EF BB BF in file - now authentication works for them too.</li>
@@ -90,19 +90,19 @@ Simple Invoices - Changelog
 		<li>Updated PHPMailer to v2.10 Beta 1 for PHP5</li>
 		<li>lang/en-gb/lang.php capitalised correctly</li>
 		<li>Default Customer now shows up correctly on all add new invoice pages</li>
-		<li>Editing invoice with custom date format issue fixed : http://simpleinvoices.org/forum/topic-424.html</li>
+		<li>Editing invoice with custom date format issue fixed : https://github.com/skillbobby/spiggle-invoices/forum/topic-424.html</li>
 	</ul>
 </ul>
 <ul><li>2007-11-16
 	<ul>
 		<li>Security patch to fix issue with the login system - could be bypassed by disabling javascript support</li>
 		<li>Documentation and docs.php udpates</li>
-		<li>Default language on upgrade from older version, refer: http://simpleinvoices.org/forum/topic-359.html</li>
+		<li>Default language on upgrade from older version, refer: https://github.com/skillbobby/spiggle-invoices/forum/topic-359.html</li>
 	</ul>
 </ul>
 <ul><li>2007-10-02 aka AFL Grand Final celebration release</li>
 	<ul>
-		<li>PHP5 and above only - Simple Invoices will no longer work on PHP4 servers</li>
+		<li>PHP5 and above only - Spiggle Invoices will no longer work on PHP4 servers</li>
 		<li>Invoices now can be deleted- This is can be enabled via the System Preferences page</li>
 		<li>Adding more items to an existing invoice via the edit page it now possible</li>
 		<li>New javascript menu included - now works in IEs,FF and Opera</li>
@@ -115,7 +115,7 @@ Simple Invoices - Changelog
 		<li>System Defautls renamed to System Preferences</li>
 		<li>Authentication can now be set via the config.php file - no need to adjust include_auth.php anymore</li>
 		<li>Customer add template fixed for if no name entered</li>
-		<li><a href="http://code.google.com/p/simpleinvoices/issues/detail?id=106">Issue 106</a>Edit tax rates bug fixed</li>
+		<li><a href="http://code.google.com/p/spiggle-invoices/issues/detail?id=106">Issue 106</a>Edit tax rates bug fixed</li>
 		<li>Report: Debtors owing by customer sql fixed</li>
 		<li>SQL patch to alter tax rate to 3 decimal places</li>
 	</ul>
@@ -134,7 +134,7 @@ Simple Invoices - Changelog
 </ul
 ><ul><li>2007-05-23</li>
 	<ul>
-		<li>Email function added, you can now email an invoice as PDF in Simple Invoices</li>
+		<li>Email function added, you can now email an invoice as PDF in Spiggle Invoices</li>
 		<li>Moved to smarty for templating system</li>
 		<li>Major rewrite (refactoring) of backend code by aplsyia to simplify and make sane</li>
 		<li>Replace the javascript validation with a purely php validation system</li>
@@ -143,10 +143,10 @@ Simple Invoices - Changelog
 		<li>Lots of small optimizations</li>
 		<li>Introduced XHTML header</li>
 		<li>Czech translation added</li>
-		<li><a href="http://code.google.com/p/simpleinvoices/issues/detail?id=75">Issue 75</a>Stop browsing to the source .php files</li>
-		<li><a href="http://code.google.com/p/simpleinvoices/issues/detail?id=90">Issue 90</a>Translation update: save button updates</li>
-		<li><a href="http://code.google.com/p/simpleinvoices/issues/detail?id=84">Issue 84</a>File cleanup for live grid</li>
-		<li><a href="http://code.google.com/p/simpleinvoices/issues/detail?id=93">Issue 93</a>Translation: make the redirect pages (ie save.php) translatable</li>
+		<li><a href="http://code.google.com/p/spiggle-invoices/issues/detail?id=75">Issue 75</a>Stop browsing to the source .php files</li>
+		<li><a href="http://code.google.com/p/spiggle-invoices/issues/detail?id=90">Issue 90</a>Translation update: save button updates</li>
+		<li><a href="http://code.google.com/p/spiggle-invoices/issues/detail?id=84">Issue 84</a>File cleanup for live grid</li>
+		<li><a href="http://code.google.com/p/spiggle-invoices/issues/detail?id=93">Issue 93</a>Translation: make the redirect pages (ie save.php) translatable</li>
 		<li>Old invoice templates (old_lco and old_original) retired, sorry Gaelyne, we moved to a new template system and these didnt make it</li>
 		<li>ibox replaced with greybox as the ajax alert box of choice</li>
 		<li>PDF name now 'Wording for invoice'.'Invoice ID'.pdf (ie. Invoice12.pdf or Estimate8.pdf)</li>
@@ -155,7 +155,7 @@ Simple Invoices - Changelog
 		<li>Logo directory moved from images/logos to templates/invoices/logos</li>
 		<li>css update by lionel</li>
 		<li>MySQL connect - pretty info messages instead of errors all over the page</li>
-		<li>SQL Pathces: system changes - manage screen made all nice and if are patches to be applied you have to apply them before using Simple Invoices</li>
+		<li>SQL Pathces: system changes - manage screen made all nice and if are patches to be applied you have to apply them before using Spiggle Invoices</li>
 		<li>System defaults: moved to a new db format to be sane</li>
 		<li>Documentation system altered</li>
 		<li>Reports: If report runs OK you no longer see the did you get an OOPS error message</li>
@@ -173,24 +173,24 @@ Simple Invoices - Changelog
 <ul><li>2007-03-05
 	<ul>
 		<li>New live grid ajax (Live Grid Plus + OpenRico) used to manage the display of all the table info in the 'manage' pages.  The old tablesorter and filtering has been removed.
-		<li><a href="http://code.google.com/p/simpleinvoices/issues/detail?id=79">Issue 79</a>Custom field extended to support be in invoices
-		<li><a href="http://code.google.com/p/simpleinvoices/issues/detail?id=78">Issue 78</a>The ajax info page/alert boxes moved from jQuery thickbox to ibox so as to work with the new open rico live grid
-		<li><a href="http://code.google.com/p/simpleinvoices/issues/detail?id=81">Issue 81</a>New info page for Custom Fields in voices
-		<li><a href="http://code.google.com/p/simpleinvoices/issues/detail?id=80">Issue 80</a>New info detailing what custom fields are
-		<li><a href="http://code.google.com/p/simpleinvoices/issues/detail?id=74">Issue 74</a>Standardised on using Engligh Number system throughout (ie, 2,400.00 instead of 2400)
-		<li><a href="http://code.google.com/p/simpleinvoices/issues/detail?id=86">Issue 86</a>Live grid modified to work with IT
+		<li><a href="http://code.google.com/p/spiggle-invoices/issues/detail?id=79">Issue 79</a>Custom field extended to support be in invoices
+		<li><a href="http://code.google.com/p/spiggle-invoices/issues/detail?id=78">Issue 78</a>The ajax info page/alert boxes moved from jQuery thickbox to ibox so as to work with the new open rico live grid
+		<li><a href="http://code.google.com/p/spiggle-invoices/issues/detail?id=81">Issue 81</a>New info page for Custom Fields in voices
+		<li><a href="http://code.google.com/p/spiggle-invoices/issues/detail?id=80">Issue 80</a>New info detailing what custom fields are
+		<li><a href="http://code.google.com/p/spiggle-invoices/issues/detail?id=74">Issue 74</a>Standardised on using Engligh Number system throughout (ie, 2,400.00 instead of 2400)
+		<li><a href="http://code.google.com/p/spiggle-invoices/issues/detail?id=86">Issue 86</a>Live grid modified to work with IT
 		<li>Romanian translation added
 	</ul>
 </ul>
 <ul><li>2007-02-06
 	<ul>
 		<li>Manage Customer amount owed calculation updated
-		<li><a href="http://code.google.com/p/simpleinvoices/issues/detail?id=35">Issue 35</a>PDF security issues fixed
-		<li><a href="http://code.google.com/p/simpleinvoices/issues/detail?id=50">Issue 50</a>Process Payment: Auto populate the amount field with the owed value
-		<li><a href="http://code.google.com/p/simpleinvoices/issues/detail?id=58">Issue 58</a>Date format woes fixed
-		<li><a href="http://code.google.com/p/simpleinvoices/issues/detail?id=65">Issue 65</a>Invoice date: make editable
-		<li><a href="http://code.google.com/p/simpleinvoices/issues/detail?id=72">Issue 72</a>Sort not working correctly - fixed
-		<li>Note: If your using authentification please read: <a href="http://simpleinvoices.org/wiki/doku.php?id=how_do_i_enable_authentification_ie_a_login_system_in_simple_invoices">http://simpleinvoices.org/wiki/doku.php?id=how_do_i_enable_authentification_ie_a_login_system_in_simple_invoices</a> as there have been changes
+		<li><a href="http://code.google.com/p/spiggle-invoices/issues/detail?id=35">Issue 35</a>PDF security issues fixed
+		<li><a href="http://code.google.com/p/spiggle-invoices/issues/detail?id=50">Issue 50</a>Process Payment: Auto populate the amount field with the owed value
+		<li><a href="http://code.google.com/p/spiggle-invoices/issues/detail?id=58">Issue 58</a>Date format woes fixed
+		<li><a href="http://code.google.com/p/spiggle-invoices/issues/detail?id=65">Issue 65</a>Invoice date: make editable
+		<li><a href="http://code.google.com/p/spiggle-invoices/issues/detail?id=72">Issue 72</a>Sort not working correctly - fixed
+		<li>Note: If your using authentification please read: <a href="https://github.com/skillbobby/spiggle-invoices/wiki/doku.php?id=how_do_i_enable_authentification_ie_a_login_system_in_spiggle_invoices">https://github.com/skillbobby/spiggle-invoices/wiki/doku.php?id=how_do_i_enable_authentification_ie_a_login_system_in_spiggle_invoices</a> as there have been changes
 		<li>SQL Patches
 			<ul>
 				<li>Adding data to the custom fields table for invoice
@@ -201,21 +201,21 @@ Simple Invoices - Changelog
 
 <ul><li>2007-02-02
 	<ul>
-		<li><a href="http://code.google.com/p/simpleinvoices/issues/detail?id=73">Issue 73</a>Security: Controller.php doesnt validate the $_GET input
-		<li><a href="http://code.google.com/p/simpleinvoices/issues/detail?id=71">Issue 71</a> Null Invoice: Consulting style issue (consulting type since removed)
+		<li><a href="http://code.google.com/p/spiggle-invoices/issues/detail?id=73">Issue 73</a>Security: Controller.php doesnt validate the $_GET input
+		<li><a href="http://code.google.com/p/spiggle-invoices/issues/detail?id=71">Issue 71</a> Null Invoice: Consulting style issue (consulting type since removed)
 		<li>Manage tables font size reduction
-		<li>Known Issue: <a href="http://code.google.com/p/simpleinvoices/issues/detail?id=73">Issue 72</a>Sort not working correctly for numbers
+		<li>Known Issue: <a href="http://code.google.com/p/spiggle-invoices/issues/detail?id=73">Issue 72</a>Sort not working correctly for numbers
 	</ul>
 </ul>
 	
 <ul><li>2007-01-25
 	<ul>
-		<li><a href="http://code.google.com/p/simpleinvoices/issues/detail?id=68">Issue 68</a>File structure modified
-		<li><a href="http://code.google.com/p/simpleinvoices/issues/detail?id=69">Issue 69</a>Controller script added and urls system modified
-		<li><a href="http://code.google.com/p/simpleinvoices/issues/detail?id=70">Issue 70</a>Invoice templates names changed and system modified
-		<li><a href="http://code.google.com/p/simpleinvoices/issues/detail?id=63">Issue 63</a>MySQL password format changed to MD5
-		<li><a href="http://code.google.com/p/simpleinvoices/issues/detail?id=63">Issue 66</a>New user interface added
-		<li><a href="http://code.google.com/p/simpleinvoices/issues/detail?id=64">Issue 64</a>Authentification: Headers already sent drama resolved
+		<li><a href="http://code.google.com/p/spiggle-invoices/issues/detail?id=68">Issue 68</a>File structure modified
+		<li><a href="http://code.google.com/p/spiggle-invoices/issues/detail?id=69">Issue 69</a>Controller script added and urls system modified
+		<li><a href="http://code.google.com/p/spiggle-invoices/issues/detail?id=70">Issue 70</a>Invoice templates names changed and system modified
+		<li><a href="http://code.google.com/p/spiggle-invoices/issues/detail?id=63">Issue 63</a>MySQL password format changed to MD5
+		<li><a href="http://code.google.com/p/spiggle-invoices/issues/detail?id=63">Issue 66</a>New user interface added
+		<li><a href="http://code.google.com/p/spiggle-invoices/issues/detail?id=64">Issue 64</a>Authentification: Headers already sent drama resolved
 		<li>Manage Invoices: some unneeded filters removed
 		<li>Jquery greybox replace with Jquery thickbox as the ajax popup window javascript
 		<li>Menus structure modification - Manage then Add
@@ -230,11 +230,11 @@ Simple Invoices - Changelog
 
 <ul><li>2006-12-11
 	<ul>
-		<li><a href="http://code.google.com/p/simpleinvoices/issues/detail?id=55">Issue 55</a> Custom Fields added to billers, customers, and products
-		<li><a href="http://code.google.com/p/simpleinvoices/issues/detail?id=30">Issue 30</a> Issue with blank fields and commas being displayed on the invoice has been fixed, now only fields which are not null get displayed and the commas appera in the right places
+		<li><a href="http://code.google.com/p/spiggle-invoices/issues/detail?id=55">Issue 55</a> Custom Fields added to billers, customers, and products
+		<li><a href="http://code.google.com/p/spiggle-invoices/issues/detail?id=30">Issue 30</a> Issue with blank fields and commas being displayed on the invoice has been fixed, now only fields which are not null get displayed and the commas appera in the right places
 		<li>Invoice templates updated to enable custom fields and moved to a more css base
 		<li>Language files updated
-		<li>More of Simple Invoices made translatable
+		<li>More of Spiggle Invoices made translatable
 		<li>Manage Custom Fields page added
 		<li>Quick View: updated with show/hide buttons to toggle the amount of info displayed on screen, and alter for the Custom Fields
 		<li>Customer details page tab feature revamped to include an updated style 
@@ -242,9 +242,9 @@ Simple Invoices - Changelog
 		<li>Index page: warning added for MySQL4, IE, Konqueror, and Safari users
 		<li>Index page: warning added to notified if database patches are required to be run
 		<li>Database Upgrade Manager: updated to display the number of patches that need to be displayed
-		<li><a href="http://code.google.com/p/simpleinvoices/issues/detail?id=30">Issue 43</a> Street address 2 field added to customers and billers
-		<li><a href="http://code.google.com/p/simpleinvoices/issues/detail?id=30">Issue 32</a> Add amount owed on the invoice print out
-		<li><a href="http://code.google.com/p/simpleinvoices/issues/detail?id=53">Issue 53</a> MySQL 4 sql file: auto-increment added even though phpMyAdmin doesnt include it in the export (using MySQL 4 compatability)
+		<li><a href="http://code.google.com/p/spiggle-invoices/issues/detail?id=30">Issue 43</a> Street address 2 field added to customers and billers
+		<li><a href="http://code.google.com/p/spiggle-invoices/issues/detail?id=30">Issue 32</a> Add amount owed on the invoice print out
+		<li><a href="http://code.google.com/p/spiggle-invoices/issues/detail?id=53">Issue 53</a> MySQL 4 sql file: auto-increment added even though phpMyAdmin doesnt include it in the export (using MySQL 4 compatability)
 		<li>Mobile phone field added to customers
 		<li>8 sql patches added (number 25 to number 23)
 		<li>Known issues with this release:
@@ -256,11 +256,11 @@ Simple Invoices - Changelog
 </ul>
 <ul><li>2006-10-27
 	<ul>
-		<li><a href="http://code.google.com/p/simpleinvoices/issues/detail?id=29">Issue 29</a> fixed: Drop down lists now sorted alphabetically
-		<li><a href="http://code.google.com/p/simpleinvoices/issues/detail?id=31&can=6&q=">Issue 31</a> notes field added to products, billers, and customers
+		<li><a href="http://code.google.com/p/spiggle-invoices/issues/detail?id=29">Issue 29</a> fixed: Drop down lists now sorted alphabetically
+		<li><a href="http://code.google.com/p/spiggle-invoices/issues/detail?id=31&can=6&q=">Issue 31</a> notes field added to products, billers, and customers
 		<li>Customer details page revamped to include a tabbed interface for the notes and invoice listing
-		<li><a href="http://code.google.com/p/simpleinvoices/issues/detail?id=34&can=2&q=">Issue 34</a> The php include() system has had a cleanup and files can be included in all pages by editing ./include/include_main.php
-		<li><a href="http://code.google.com/p/simpleinvoices/issues/detail?id=21&can=2&q=">Issue 21</a> More pages have been made translatable
+		<li><a href="http://code.google.com/p/spiggle-invoices/issues/detail?id=34&can=2&q=">Issue 34</a> The php include() system has had a cleanup and files can be included in all pages by editing ./include/include_main.php
+		<li><a href="http://code.google.com/p/spiggle-invoices/issues/detail?id=21&can=2&q=">Issue 21</a> More pages have been made translatable
                 <li>SQL Patches
                         <ul>
                                 <li>ALTER TABLE `si_customers` ADD `c_notes` TEXT NULL AFTER `c_email`
@@ -277,14 +277,14 @@ Simple Invoices - Changelog
 		<li>German translation added
 		<li>Menu text made more easilty translatable
 		<li>Documentation upgraded to include FAQs
-		<li>Creation of a new cache directory to make it easier to setup Simple Invoices
+		<li>Creation of a new cache directory to make it easier to setup Spiggle Invoices
 	</ul>
 </ul>
 <ul><li>2006-10-06
 	<ul>
 		<li>New invoice template added
 		<li>The previous default invoice template 'print_preview.php' has been renamed 'print_preview_basic.php'
-		<li>Updating of the invoice templates to resolve Issue 20 - http://code.google.com/p/simpleinvoices/issues/detail?id=20&can=2&q=
+		<li>Updating of the invoice templates to resolve Issue 20 - http://code.google.com/p/spiggle-invoices/issues/detail?id=20&can=2&q=
 		<li>Italian tax rate - ITA of 20% added 
 		<li>German tax rate - MWSt (DE) of 16% added 
 	</ul>
@@ -333,9 +333,9 @@ Simple Invoices - Changelog
 		<li>System Defaults modified to be able to select default payment type
 		<li>Print Preview modified to be able to 'click through' to the Manage Payments filtered by invoice or customer
 		<li>The 'Manage' pages have been modified to include a header and be able to create a New Item button
-		<li><a href ="https://mirror2.cvsdude.com/trac/simpleinvoices/simpleinvoices/ticket/45">Ticket 45</a>PDF printing issues fixed
-		<li><a href ="https://mirror2.cvsdude.com/trac/simpleinvoices/simpleinvoices/ticket/23">Ticket 23</a>'Add' button it the Manage pages done
-		<li>Clent Accounts<a href="https://mirror2.cvsdude.com/trac/simpleinvoices/simpleinvoices/wiki/Client_Accounts">Stage 2</a> :<a href="https://mirror2.cvsdude.com/trac/simpleinvoices/simpleinvoices/ticket/41">implemented</a>
+		<li><a href ="https://mirror2.cvsdude.com/trac/spiggle-invoices/spiggle-invoices/ticket/45">Ticket 45</a>PDF printing issues fixed
+		<li><a href ="https://mirror2.cvsdude.com/trac/spiggle-invoices/spiggle-invoices/ticket/23">Ticket 23</a>'Add' button it the Manage pages done
+		<li>Clent Accounts<a href="https://mirror2.cvsdude.com/trac/spiggle-invoices/spiggle-invoices/wiki/Client_Accounts">Stage 2</a> :<a href="https://mirror2.cvsdude.com/trac/spiggle-invoices/spiggle-invoices/ticket/41">implemented</a>
 		<li>SQL Patches
 			<ul>
 				<li>CREATE TABLE `si_payment_types` (`pt_id` INT( 10 ) NOT NULL AUTO_INCREMENT PRIMARY KEY ,`pt_description` VARCHAR( 250 ) NOT NULL ,`pt_enabled` VARCHAR( 1 ) NOT NULL DEFAULT '1');
@@ -347,13 +347,13 @@ Simple Invoices - Changelog
 </ul>
 <ul><li>2006-08-25
         <ul>
-		<li>Clent Accounts added: <a href="https://mirror2.cvsdude.com/trac/simpleinvoices/simpleinvoices/wiki/Client_Accounts">Stage 1</a> :<a href="https://mirror2.cvsdude.com/trac/simpleinvoices/simpleinvoices/ticket/40">complete</a>
+		<li>Clent Accounts added: <a href="https://mirror2.cvsdude.com/trac/spiggle-invoices/spiggle-invoices/wiki/Client_Accounts">Stage 1</a> :<a href="https://mirror2.cvsdude.com/trac/spiggle-invoices/spiggle-invoices/ticket/40">complete</a>
 			<ul>
 				<li>In Manage Invoice/Manage Customer and Customer Details pages the fields "Total","Piad","owing" have been added to reflect the customers account summary
 				<li>A Process Payment feature has been added in Manage Invoice and Quick View to allow the recording of payments by clients for invoice
 			</ul>
-		<li><a href="https://mirror2.cvsdude.com/trac/simpleinvoices/simpleinvoices/ticket/25">Ticket 25:</a>Blank Biller/Customer bug fixed
-		<li><a href="https://mirror2.cvsdude.com/trac/simpleinvoices/simpleinvoices/ticket/39">Ticket 39:</a>A tax_id field has been added to the items table to aid reporting 
+		<li><a href="https://mirror2.cvsdude.com/trac/spiggle-invoices/spiggle-invoices/ticket/25">Ticket 25:</a>Blank Biller/Customer bug fixed
+		<li><a href="https://mirror2.cvsdude.com/trac/spiggle-invoices/spiggle-invoices/ticket/39">Ticket 39:</a>A tax_id field has been added to the items table to aid reporting 
 		<li>5 new themes added
                 <li>SQL Patches
 	                 <ul>
@@ -424,7 +424,7 @@ Simple Invoices - Changelog
 </ul>
 <ul><li>2006-05-31
 	<ul>
-		<li>Database Backup - this now works, so the user can backup the Simple Invoices database at will through Simple Invoices
+		<li>Database Backup - this now works, so the user can backup the Spiggle Invoices database at will through Spiggle Invoices
 		<li>Invoice - Consulting: new invoice type added (since removed), this is a cross between and total and an itemised invoice, allowing the user to create an invoice with multiple items and editable item descriptions - similar to how a consulting firm creates invoices
 		<li>SQL Patches
 			<ul>
@@ -479,7 +479,7 @@ Simple Invoices - Changelog
 	<li>print_view_manual.php has been renamed to print_quick_view.php
 	<li>Add leightbox text popups 
 	<li>Add input validation 
-	<li>SQL PatchManager (Upgrade Database in the Option menu) has been added, this allows for the upgrade of the Simple Invoices database from within Simple Invoices, so the user no longer has to manually run sql sripts when Simple Invoices is upgraded. 
+	<li>SQL PatchManager (Upgrade Database in the Option menu) has been added, this allows for the upgrade of the Spiggle Invoices database from within Spiggle Invoices, so the user no longer has to manually run sql sripts when Spiggle Invoices is upgraded. 
 	<li>SQL Patches
 	<ul>
 		<li>#update invoice no details to have a default currency sign of $
@@ -511,7 +511,7 @@ PRIMARY KEY ( `sql_id` )
 	   </ul>
        </ul>
 <ul><li>2006-05-03
-	<ul><li>SQL file fix - SimpleInvoiceDatabase-MySQL4_0.sql added to enable the installation of the Simple Invoices database in MySQL 4.0.  SimpleInvoicesDatabase.sql works with MySQL 4.1 and above
+	<ul><li>SQL file fix - SpiggleInvoicesDatabase-MySQL4_0.sql added to enable the installation of the Spiggle Invoices database in MySQL 4.0.  SpiggleInvoicesDatabase.sql works with MySQL 4.1 and above
        </ul>
        </ul>
        

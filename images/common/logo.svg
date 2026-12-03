@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="Spiggle Invoices">
+  <title>Spiggle Invoices</title>
+  <circle cx="28" cy="46" r="22" fill="#00b2ed"/>
+  <circle cx="48" cy="58" r="16" fill="#f47996"/>
+  <text x="78" y="62" fill="#080808" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="36" font-weight="700">Spiggle</text>
+  <text x="232" y="62" fill="#005c8a" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="36" font-weight="500">Invoices</text>
+</svg>

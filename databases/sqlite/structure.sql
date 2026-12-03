@@ -1,4 +1,4 @@
--- Simple Invoices - SQLite Schema
+-- Spiggle Invoices - SQLite Schema
 -- Converted from MySQL structure; requires SQLite 3.24+
 
 CREATE TABLE IF NOT EXISTS si_biller (

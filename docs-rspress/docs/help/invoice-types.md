@@ -1,6 +1,6 @@
 # Invoice Types
 
-Simple Invoices supports three types of invoices to accommodate different billing scenarios.
+Spiggle Invoices supports three types of invoices to accommodate different billing scenarios.
 
 ## Total Invoice
 

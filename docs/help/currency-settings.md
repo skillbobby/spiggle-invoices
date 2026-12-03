@@ -43,7 +43,7 @@ Set a default by editing any currency and checking "Default". The previous defau
 
 ## How Locale Affects Currency Display
 
-Simple Invoices uses PHP's `intl` extension (`NumberFormatter`) when both a locale and a currency code are available. This produces locale-appropriate formatting for the amounts shown on printed invoices and PDFs.
+Spiggle Invoices uses PHP's `intl` extension (`NumberFormatter`) when both a locale and a currency code are available. This produces locale-appropriate formatting for the amounts shown on printed invoices and PDFs.
 
 ### Same Currency, Different Locales
 
@@ -89,7 +89,7 @@ Each currency has a symbol position — `left` (symbol before amount, e.g. `$100
 
 ### Smart Defaults
 
-When you create a currency, Simple Invoices assigns a sensible default position based on the region:
+When you create a currency, Spiggle Invoices assigns a sensible default position based on the region:
 
 | Position | Typical Currencies |
 |----------|--------------------|

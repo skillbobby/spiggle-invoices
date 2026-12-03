@@ -17,7 +17,7 @@
 #   SI_S3_REGION=garage
 
 services:
-  simpleinvoices:
+  spiggle-invoices:
     depends_on:
       garage:
         condition: service_healthy
@@ -38,7 +38,7 @@ services:
       - garage_meta:/var/lib/garage/meta
       - garage_data:/var/lib/garage/data
     networks:
-      - simpleinvoices-net
+      - spiggle-invoices-net
     healthcheck:
       test: ["CMD", "garage", "status", "--check"]
       interval: 10s

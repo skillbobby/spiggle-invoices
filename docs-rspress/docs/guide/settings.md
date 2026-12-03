@@ -1,6 +1,6 @@
 # Settings & Configuration
 
-Configure Simple Invoices to match your business needs.
+Configure Spiggle Invoices to match your business needs.
 
 ## System Preferences
 

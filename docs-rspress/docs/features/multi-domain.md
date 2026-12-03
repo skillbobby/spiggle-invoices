@@ -1,10 +1,10 @@
 # Multi-Domain (SaaS)
 
-Simple Invoices is built with a **multi-domain architecture** from the ground up. Run a full invoice SaaS with as many distinct domains, clients, or tenants as you want: all from a single installation.
+Spiggle Invoices is built with a **multi-domain architecture** from the ground up. Run a full invoice SaaS with as many distinct domains, clients, or tenants as you want: all from a single installation.
 
 ## What is Multi-Domain?
 
-Each **domain** in Simple Invoices is a completely isolated workspace with its own:
+Each **domain** in Spiggle Invoices is a completely isolated workspace with its own:
 
 | Resource | Per-Domain |
 |----------|-----------|
@@ -69,4 +69,4 @@ The `auth_session->domain_id` determines which domain's data is loaded.
 3. Add users for the domain
 4. Each domain builds from the same core tables, keeping maintenance simple
 
-This architecture has been powering Simple Invoices installations since 2005.
+This architecture has been powering Spiggle Invoices installations since 2005.

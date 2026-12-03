@@ -1,6 +1,6 @@
 # Managing Invoices
 
-Simple Invoices supports three invoice styles, full line-item management, and PDF/email delivery.
+Spiggle Invoices supports three invoice styles, full line-item management, and PDF/email delivery.
 
 ## Invoice Types
 

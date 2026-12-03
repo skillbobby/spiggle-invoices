@@ -14,7 +14,7 @@ class db
 		global $config;
         //check if PDO is availbel
 
-        class_exists('PDO',false) ? "" : simpleInvoicesError("PDO");
+        class_exists('PDO',false) ? "" : spiggleInvoicesError("PDO");
 		/*
 		* strip the pdo_ section from the adapter
 		*/
@@ -22,7 +22,7 @@ class db
 
 		if(!defined('PDO::MYSQL_ATTR_INIT_COMMAND') AND $pdoAdapter == "mysql" AND $config->database->utf8 == true)
 		{
-            simpleInvoicesError("PDO_mysql_attr");
+            spiggleInvoicesError("PDO_mysql_attr");
 		}
 
 		try
@@ -84,7 +84,7 @@ class db
 		}
 		catch( PDOException $exception )
 		{
-			simpleInvoicesError("dbConnection",$exception->getMessage());
+			spiggleInvoicesError("dbConnection",$exception->getMessage());
 			die($exception->getMessage());
 		}
 
@@ -132,7 +132,7 @@ class db
 			//$sth->closeCursor();
 			if ($sth->errorCode() > '0')
 			{
-				simpleInvoicesError('sql',$sth->errorInfo(),$sqlQuery);
+				spiggleInvoicesError('sql',$sth->errorInfo(),$sqlQuery);
 			}
 		} catch(Exception $e){
 			echo $e->getMessage();

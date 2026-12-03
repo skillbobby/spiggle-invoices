@@ -1,8 +1,8 @@
 {{-- Auth login - uses header (Tabler layout) and has its own footer - full page-center layout --}}
 @include('templates.default.header')
 @php
-	$appName = $config->app?->name ?? ($LANG['simple_invoices'] ?? '');
-	$appWebsite = $config->app?->website ?? 'http://www.simpleinvoices.org';
+	$appName = $config->app?->name ?? ($LANG['spiggle_invoices'] ?? '');
+	$appWebsite = $config->app?->website ?? 'https://github.com/skillbobby/spiggle-invoices';
 	$registerAllowed = $registerAllowed ?? false;
 	$registerTabActive = !empty($registerTabActive);
 @endphp
@@ -121,7 +121,7 @@
 	</div>
 	<footer class="footer footer-transparent d-print-none">
 		<div class="container-xl text-center text-muted">
-			<a href="{{ $appWebsite }}" target="_blank" rel="noopener">{{ $LANG['simple_invoices_powered_by'] ?? '' }}</a>
+			<a href="{{ $appWebsite }}" target="_blank" rel="noopener">{{ $LANG['spiggle_invoices_powered_by'] ?? '' }}</a>
 		</div>
 	</footer>
 </div>

@@ -188,7 +188,7 @@ class inventory {
         $email -> from = $email->get_admin_email();
         $email -> to = $email->get_admin_email();
         #$email -> bcc = "justin@localhost";
-        $email -> subject = "Simple Invoices reorder level email";
+        $email -> subject = "Spiggle Invoices reorder level email";
         $email -> send ();
 
         return $return;

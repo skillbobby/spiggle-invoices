@@ -250,11 +250,11 @@ function siPatchDownload(type, btn) {
             var raw, filename, mime;
             if (type === 'sql') {
                 raw      = data.raw;
-                filename = 'simple_invoices_backup_' + stamp + '.sql';
+                filename = 'spiggle_invoices_backup_' + stamp + '.sql';
                 mime     = 'application/octet-stream';
             } else {
                 raw      = JSON.stringify(data.data, null, 2);
-                filename = 'simple_invoices_data_' + stamp + '.json';
+                filename = 'spiggle_invoices_data_' + stamp + '.json';
                 mime     = 'application/json';
             }
 

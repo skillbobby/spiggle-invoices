@@ -1,6 +1,6 @@
 # User Roles & Permissions
 
-Simple Invoices uses role-based access control to manage what each user can do.
+Spiggle Invoices uses role-based access control to manage what each user can do.
 
 ## Available Roles
 

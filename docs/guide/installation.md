@@ -1,6 +1,6 @@
 # Installation
 
-Simple Invoices can be installed in two ways. Choose the one that fits your setup.
+Spiggle Invoices can be installed in two ways. Choose the one that fits your setup.
 
 ## <span class="badge bg-success me-1">Recommended</span> Docker
 

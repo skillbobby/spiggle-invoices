@@ -23,14 +23,30 @@ class email
 	function send()
 	{
 		global $config;
+
+		if (in_array($this->format, ['invoice', 'cron_invoice', 'reminder'], true) && !empty($this->id)) {
+			$domainId = (int) ($this->domain_id ?: domain_id::get());
+			$this->notes .= si_email_pay_block((int) $this->id, $domainId);
+		}
+
+		$driver = strtolower((string) ($config->email->driver ?? 'smtp'));
+		if ($driver === 'mailjinny') {
+			require_once __DIR__ . '/email/MailjinnyTransport.php';
+			$error = MailjinnyTransport::send($this, $config);
+			if ($error !== '') {
+				return $error;
+			}
+			return $this->successMessage();
+		}
 		
 		$mail = new PHPMailer(true);
 
 		try {
-			// Server settings
+			// Server settings. Port is set even when auth is off so Mailpit on 1025 works.
 			if($config->email->use_local_sendmail == false) {
 				$mail->isSMTP();
 				$mail->Host = $config->email->host;
+				$mail->Port = (int) ($config->email->smtpport ?: 25);
 				
 				if($config->email->smtp_auth == true) {
 					$mail->SMTPAuth = true;
@@ -43,8 +59,6 @@ class email
 					} elseif ($config->email->secure == 'tls') {
 						$mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
 					}
-					
-					$mail->Port = $config->email->smtpport;
 				}
 				
 				//Custom connection options for self-signed certificates
@@ -84,13 +98,20 @@ class email
 			$mail->send();
 
 		} catch (Exception $e) {
-			echo '<strong>Mail Protocol Exception:</strong> ' .  $e->getMessage();
-			exit;
+			return 'Mail Protocol Exception: ' . $e->getMessage();
 		}
 
-		// Remove temp invoice
-		unlink("./tmp/cache/$this->attachment");
+		$attachmentPath = './tmp/cache/' . $this->attachment;
+		if (!empty($this->attachment) && is_file($attachmentPath)) {
+			unlink($attachmentPath);
+		}
 
+		return $this->successMessage();
+	}
+
+	private function successMessage(): string
+	{
+		$message = '';
 		switch ($this->format)
 		{
 			case "invoice":

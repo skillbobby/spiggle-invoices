@@ -4,12 +4,12 @@
  * without web server / PHP-FPM timeouts.
  *
  * Usage:
- *   php cli/import_json.php /path/to/simple_invoices_data.json
+ *   php cli/import_json.php /path/to/spiggle_invoices_data.json
  *
  * Memory: the JSON string and decoded arrays both live in RAM (often several × file size).
  * Override when 8G is not enough (use -1 for PHP “unlimited”, subject to Docker/host RAM):
  *   SI_IMPORT_MEMORY_LIMIT=-1 php cli/import_json.php ./dump.json
- *   docker compose exec -e SI_IMPORT_MEMORY_LIMIT=-1 simpleinvoices php /var/www/html/cli/import_json.php /tmp/import.json
+ *   docker compose exec -e SI_IMPORT_MEMORY_LIMIT=-1 spiggle-invoices php /var/www/html/cli/import_json.php /tmp/import.json
  *
  * Default CLI limit if unset: 8192M.
  */

@@ -7,6 +7,11 @@ global $auth_session;
 		return;
 	}
 
+	// Customers pay from an email link, and providers call webhooks, without a staff session.
+	if (function_exists('si_request_is_public_payment') && si_request_is_public_payment((string) $module, $_GET['view'] ?? null)) {
+		return;
+	}
+
 	$acl_view   = $_GET['view'] ?? null;
 	$acl_action = $_GET['action'] ?? null;
 	$role_name  = $auth_session->role_name ?? '';

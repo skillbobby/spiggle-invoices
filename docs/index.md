@@ -2,7 +2,7 @@
 pageType: home
 link-rss: blog
 hero:
-  name: Simple Invoices
+  name: Spiggle Invoices
   text: Free, open-source invoicing since 2005
   tagline: Create and manage invoices, clients, and payments — on your own server
   actions:
@@ -14,7 +14,7 @@ hero:
       link: /features/free-open-source
     - theme: alt
       text: GitHub
-      link: https://github.com/simpleinvoices/simpleinvoices
+      link: https://github.com/skillbobby/spiggle-invoices
 features:
   - title: Multi-Language
     details: 41+ languages with per-invoice language settings. Your admin team works in English while customers see invoices in their native language.

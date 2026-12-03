@@ -1,6 +1,6 @@
 # Free & Open Source
 
-Simple Invoices is **free software** released under the **GNU General Public License v3 (GPLv3)**. No license fees, no per-user charges, no hidden costs.
+Spiggle Invoices is **free software** released under the **GNU General Public License v3 (GPLv3)**. No license fees, no per-user charges, no hidden costs.
 
 ## What This Means
 
@@ -20,9 +20,9 @@ Simple Invoices is **free software** released under the **GNU General Public Lic
 
 ## Community
 
-Simple Invoices has been community-driven since 2005:
+Spiggle Invoices has been community-driven since 2005:
 
-- **GitHub:** [github.com/simpleinvoices/simpleinvoices](https://github.com/simpleinvoices/simpleinvoices)
+- **GitHub:** [github.com/skillbobby/spiggle-invoices](https://github.com/skillbobby/spiggle-invoices)
 - Contributions welcome: pull requests, bug reports, translations
 - Community forums for support and discussion
 

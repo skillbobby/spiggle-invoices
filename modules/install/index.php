@@ -113,7 +113,7 @@ if (isset($_POST['op']) && $_POST['op'] === 'install_database') {
             );
         }
         // Auto-login with the credentials just set (or the defaults if none were supplied)
-        $loginEmail    = $adminEmail !== '' ? $adminEmail : 'demo@simpleinvoices.org';
+        $loginEmail    = $adminEmail !== '' ? $adminEmail : 'admin@localhost';
         $loginPassword = $adminPassword !== '' ? $adminPassword : 'demo';
         $user = auth_authenticate_staff_user($loginEmail, $loginPassword);
         if ($user) {

@@ -16,7 +16,7 @@
   },
   {
     "text": "Blog",
-    "link": "/blog/welcome-to-simple-invoices",
+    "link": "/blog/welcome-to-spiggle-invoices",
     "activeMatch": "^/blog/"
   },
   {

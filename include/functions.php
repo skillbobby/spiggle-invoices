@@ -1,7 +1,7 @@
 <?php
 /*
 * Script: functions.php
-*	Contain all non db query functions used in Simple Invoices
+*	Contain all non db query functions used in Spiggle Invoices
 *
 * Authors:
 *	- Justin Kelly
@@ -185,7 +185,7 @@ function dropDown($choiceArray, $defVal) {
 	return $dropDown;
 }
 
-function simpleInvoicesError($type, $info1 = "", $info2 = "") 
+function spiggleInvoicesError($type, $info1 = "", $info2 = "") 
 {
 
     switch ($type)
@@ -196,7 +196,7 @@ function simpleInvoicesError($type, $info1 = "", $info2 = "")
             $error = exit("
             <br />
             ===========================================<br />
-            Simple Invoices error<br />
+            Spiggle Invoices error<br />
             ===========================================<br />
             The ".$info1." <b>".$info2."</b> has to be writeable");
         break;
@@ -206,15 +206,15 @@ function simpleInvoicesError($type, $info1 = "", $info2 = "")
             $error = exit("
             <br />
             ===========================================<br />
-            Simple Invoices database connection problem<br />
+            Spiggle Invoices database connection problem<br />
             ===========================================<br />
             <br />
-            Could not connect to the Simple Invoices database<br /><br />
+            Could not connect to the Spiggle Invoices database<br /><br />
             For information on how to fix this pease refer to the following database error: <br /> --> <b>$info1</b><br /><br />
             If this is an Access denied error please enter the correct database connection details config/config.php
             <br />
             <br />
-            <b>Note:</b> If you are installing Simple Invoices please follow the below steps: 
+            <b>Note:</b> If you are installing Spiggle Invoices please follow the below steps: 
             <br />1. Create a blank MySQL database
             <br />2. Enter the correct database connection details in the config/config.php file
             <br />3. Refresh this page
@@ -230,11 +230,11 @@ function simpleInvoicesError($type, $info1 = "", $info2 = "")
             $error = exit("
             <br />
             ===========================================<br />
-            Simple Invoices - PDO problem<br />
+            Spiggle Invoices - PDO problem<br />
             ===========================================<br />
             <br />
             PDO is not configured in your PHP installation.<br />  
-            This means that Simple Invoices can't be used.<br /><br />
+            This means that Spiggle Invoices can't be used.<br /><br />
 
             To fix this please installed the pdo_mysql php extension.<br />
             If you are using a webhost please email them and get them to <br />
@@ -248,7 +248,7 @@ function simpleInvoicesError($type, $info1 = "", $info2 = "")
             $error = exit("
             <br />
             ===========================================<br />
-            Simple Invoices - SQL problem<br />
+            Spiggle Invoices - SQL problem<br />
             ===========================================<br />
             <br />
             The following sql statement:<br />  
@@ -265,10 +265,10 @@ function simpleInvoicesError($type, $info1 = "", $info2 = "")
             $error = exit("
             <br />
             ===========================================<br />
-            Simple Invoices - PDO - MySQL problem<br />
+            Spiggle Invoices - PDO - MySQL problem<br />
             ===========================================<br />
             <br />
-            Your Simple Invoices installation can't use the<br />
+            Your Spiggle Invoices installation can't use the<br />
             database settings 'database.utf8'.<br /><br />  
 
             To fix this please edit config/config.php and<br />
@@ -289,7 +289,7 @@ function checkConnection() {
 	global $db_server;
 	
 	if(!$dbh) {
-		simpleInvoicesError("dbConnection",$db_server,$dbh->errorInfo());
+		spiggleInvoicesError("dbConnection",$db_server,$dbh->errorInfo());
 	}
 }
 

@@ -12,15 +12,15 @@
 *	 GPL v2 or above
 *
 * Website:
-*	http://www.simpleinvoices.org
+*	https://github.com/skillbobby/spiggle-invoices
 */ --}}
 
 <div class="card">
 	<div class="card-body">
 		@php
-			$appName = $config->app?->name ?? ($LANG['simple_invoices'] ?? '');
-			$appWebsite = $config->app?->website ?? 'http://www.simpleinvoices.org';
-			$appForum = $config->app?->footer_link2_url ?? 'http://www.simpleinvoices.org/forum';
+			$appName = $config->app?->name ?? ($LANG['spiggle_invoices'] ?? '');
+			$appWebsite = $config->app?->website ?? 'https://github.com/skillbobby/spiggle-invoices';
+			$appForum = $config->app?->footer_link2_url ?? 'https://github.com/skillbobby/spiggle-invoices/forum';
 		@endphp
 		<p>{{ sprintf($LANG['help_options_menu'] ?? '', e($appName)) }}</p>
 		<p>{{ sprintf($LANG['help_other_queries'] ?? '', e($appName), '<a href="' . e($appWebsite) . '" target="_blank" rel="noopener">' . e($appWebsite) . '</a>', e($appName), '<a href="' . e($appForum) . '" target="_blank" rel="noopener">' . e($appForum) . '</a>') }}</p>

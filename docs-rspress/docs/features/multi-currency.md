@@ -1,6 +1,6 @@
 # Multi-Currency
 
-Simple Invoices supports **40+ preset currencies** plus custom currencies: each invoice can use a different currency.
+Spiggle Invoices supports **40+ preset currencies** plus custom currencies: each invoice can use a different currency.
 
 ## Preset Currencies
 

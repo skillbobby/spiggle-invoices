@@ -128,7 +128,7 @@ class backup_db {
             $close_handle = true;
         }
 
-        fwrite($output_handle, "-- Simple Invoices database backup\n");
+        fwrite($output_handle, "-- Spiggle Invoices database backup\n");
         fwrite($output_handle, "-- Database type: " . $oDB->db_type . "\n");
         fwrite($output_handle, "-- Generated: " . date('Y-m-d H:i:s') . "\n\n");
 

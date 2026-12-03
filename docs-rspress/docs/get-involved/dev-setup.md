@@ -1,6 +1,6 @@
 # Development Setup
 
-Get a local development environment running to contribute to Simple Invoices.
+Get a local development environment running to contribute to Spiggle Invoices.
 
 ## Prerequisites
 
@@ -16,12 +16,12 @@ Get a local development environment running to contribute to Simple Invoices.
 
 ```bash
 # Clone from any mirror
-git clone https://github.com/simpleinvoices/simpleinvoices.git
-# or:  git clone https://codeberg.org/simpleinvoices/simpleinvoices.git
-# or:  git clone https://git.sr.ht/~simpleinvoices/simpleinvoices
-# or:  git clone https://git.simpleinvoices.org/simpleinvoices.git
+git clone https://github.com/skillbobby/spiggle-invoices.git
+# or:  git clone https://github.com/skillbobby/spiggle-invoices/spiggle-invoices.git
+# or:  git clone https://git.sr.ht/~spiggle-invoices/spiggle-invoices
+# or:  git clone https://git.github.com/skillbobby/spiggle-invoices/spiggle-invoices.git
 
-cd simpleinvoices
+cd spiggle-invoices
 
 # PHP dependencies
 composer install
@@ -52,7 +52,7 @@ Edit `config/config.php` with your database settings:
 ```php
 'database' => 'mysql',     // mysql, pgsql, or sqlite
 'dbHost'   => 'localhost',
-'dbName'   => 'simpleinvoices',
+'dbName'   => 'spiggle-invoices',
 'dbUser'   => 'root',
 'dbPassword' => '',
 ```
@@ -63,12 +63,12 @@ For SQLite (zero-config):
 'database' => 'sqlite',
 ```
 
-No database server needed: the database file is created automatically at `databases/sqlite/simpleinvoices.sqlite`.
+No database server needed: the database file is created automatically at `databases/sqlite/spiggle-invoices.sqlite`.
 
 ## Project Structure
 
 ```
-simpleinvoices/
+spiggle-invoices/
 ├── config/
 │   ├── config.php           # Database and system configuration
 │   └── define.php           # Constants and definitions

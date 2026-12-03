@@ -17,7 +17,7 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST' && $op === 'backup_db') {
 	requireCSRFProtection($backup_action);
 
 	$today    = date("Ymd_His");
-	$filename = "simple_invoices_backup_{$today}.sql";
+	$filename = "spiggle_invoices_backup_{$today}.sql";
 
 	header('Content-Type: application/octet-stream');
 	header('Content-Disposition: attachment; filename="' . $filename . '"');
@@ -37,7 +37,7 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST' && $op === 'export_json') {
 	requireCSRFProtection($backup_action);
 
 	$today    = date("Ymd_His");
-	$filename = "simple_invoices_data_{$today}.json";
+	$filename = "spiggle_invoices_data_{$today}.json";
 
 	header('Content-Type: application/octet-stream');
 	header('Content-Disposition: attachment; filename="' . $filename . '"');

@@ -1,12 +1,12 @@
 ---
-title: "Welcome to the New Simple Invoices"
+title: "Welcome to the New Spiggle Invoices"
 published_at: 2026-05-18 10:00:00
-author: Simple Invoices Team
+author: Spiggle Invoices Team
 ---
 
-# Welcome to the New Simple Invoices
+# Welcome to the New Spiggle Invoices
 
-We're excited to announce a major refresh of Simple Invoices: the open-source invoicing platform trusted by businesses worldwide since 2005.
+We're excited to announce a major refresh of Spiggle Invoices: the open-source invoicing platform trusted by businesses worldwide since 2005.
 
 ## What's New
 
@@ -41,4 +41,4 @@ The new documentation site (you're looking at it!) is built with Rspress: a mode
 - More payment gateway integrations
 - Improved multi-language coverage
 
-Stay tuned for more updates. As always, Simple Invoices remains **free and open-source** under the GPLv3 license.
+Stay tuned for more updates. As always, Spiggle Invoices remains **free and open-source** under the GPLv3 license.

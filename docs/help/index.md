@@ -1,6 +1,6 @@
 # Help Topics
 
-This section provides detailed explanations for specific features and settings within Simple Invoices.
+This section provides detailed explanations for specific features and settings within Spiggle Invoices.
 
 Browse the sidebar to find help on:
 

@@ -1,10 +1,10 @@
-# What is Simple Invoices
+# What is Spiggle Invoices
 
-Simple Invoices is a **web-based invoice management system**: free, open-source, and self-hosted. It lets you create, manage, and send invoices from any device with a browser.
+Spiggle Invoices is a **web-based invoice management system**: free, open-source, and self-hosted. It lets you create, manage, and send invoices from any device with a browser.
 
 It's built on a traditional LAMP stack (PHP + MySQL/MariaDB/PostgreSQL/SQLite) and has been running since **2005**, making it one of the longest-running open-source invoicing projects.
 
-**[Installation →](/guide/installation)** Get Simple Invoices running
+**[Installation →](/guide/installation)** Get Spiggle Invoices running
 
 ## Key Capabilities
 
@@ -29,6 +29,6 @@ It's built on a traditional LAMP stack (PHP + MySQL/MariaDB/PostgreSQL/SQLite) a
 
 ## Next Steps
 
-- **[Installation →](/guide/installation)**: Get Simple Invoices running
+- **[Installation →](/guide/installation)**: Get Spiggle Invoices running
 - **[First Run →](/guide/first-run)**: What to do after logging in for the first time
-- **[Using Simple Invoices →](/guide/invoices)**: Detailed guides for each module
+- **[Using Spiggle Invoices →](/guide/invoices)**: Detailed guides for each module

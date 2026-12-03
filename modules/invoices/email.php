@@ -7,7 +7,7 @@
 *	 GPL v3 or above
 *
 * Website:
-* 	http://www.simpleinvoices.org
+* 	https://github.com/skillbobby/spiggle-invoices
  */
 
 //stop the direct browsing to this file - let index.php handle which files get displayed
@@ -45,6 +45,8 @@ if ($_GET['stage'] == 2 ) {
 
 	$email = new email();
 	$email -> format = 'invoice';
+	$email -> id = $invoice_id;
+	$email -> domain_id = $invoice['domain_id'] ?? domain_id::get();
 	$email -> notes = $_POST['email_notes'];
 	$email -> from = $_POST['email_from'];
 	$email -> from_friendly = $biller['name'];

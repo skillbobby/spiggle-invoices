@@ -25,7 +25,7 @@ Configure payment types under **Settings → Payment Types**:
 
 ## Online Payment Gateways
 
-Simple Invoices integrates with several payment gateways:
+Spiggle Invoices integrates with several payment gateways:
 
 - **PayPal**: Standard PayPal checkout
 - **Stripe**: Credit/debit card processing
