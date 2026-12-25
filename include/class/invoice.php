@@ -51,14 +51,14 @@ class invoice {
 		$pref_group = getPreference($this->preference_id, $this->domain_id);
 
 		// Resolve currency from preference / si_currency (same logic as insertInvoice)
-		require_once __DIR__ . '/class/CurrencySignHelper.php';
+		require_once __DIR__ . '/CurrencySignHelper.php';
 		$currency_sign = $pref_group['currency_sign'] ?? '';
 		$currency_code = trim($pref_group['currency_code'] ?? '');
 
 		$currency_id = null;
 		$currency_position = '';
 		if (!empty($pref_group['currency_id'])) {
-			require_once __DIR__ . '/class/siCurrencies.php';
+			require_once __DIR__ . '/siCurrencies.php';
 			$currRow = siCurrencies::getById((int) $pref_group['currency_id'], $this->domain_id);
 			if ($currRow) {
 				$currency_id = (int) $currRow['id'];
@@ -72,7 +72,7 @@ class invoice {
 			$currency_position = CurrencySignHelper::defaultPositionForSign($currency_sign, $currency_code);
 		}
 		if (!$currency_id && ($currency_sign !== '' || $currency_code !== '')) {
-			require_once __DIR__ . '/class/siCurrencies.php';
+			require_once __DIR__ . '/siCurrencies.php';
 			$currRow = siCurrencies::findOrCreate($this->domain_id, $currency_sign, $currency_code, $currency_position);
 			if ($currRow) {
 				$currency_id = (int) $currRow['id'];
@@ -892,7 +892,9 @@ class invoice {
 			$nii->tax         = $v['tax'];
 			$nii_id = $nii->insert_item();
 		}
-		
+
+		invoice_denorm::refreshForInvoice((int) $ni_id, $ni->domain_id);
+
 		return $ni_id;
 	}
 }

@@ -3495,10 +3495,15 @@ function pdfThis($html, $file_location = '', $pdfname = 'invoice')
 				}
 
 				$format = $sysDefaults['pdfpapersize'] ?? 'A4';
+				$mpdfTemp = dirname(__DIR__) . '/tmp/mpdf';
+				if (!is_dir($mpdfTemp)) {
+					mkdir($mpdfTemp, 0775, true);
+				}
 				$mpdf = new \Mpdf\Mpdf([
 					'mode' => 'utf-8',
 					'format' => $format,
 					'orientation' => 'P',
+					'tempDir' => $mpdfTemp,
 					'margin_left'   => (float) ($sysDefaults['pdfleftmargin'] ?? 15),
 					'margin_right'  => (float) ($sysDefaults['pdfrightmargin'] ?? 15),
 					'margin_top'    => (float) ($sysDefaults['pdftopmargin'] ?? 15),

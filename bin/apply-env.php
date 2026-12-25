@@ -70,7 +70,7 @@ $format = static function (string $value): string {
     if ($trimmed === '') {
         return '""';
     }
-    if (preg_match('/^(true|false|yes|no|null)$/i', $trimmed) || preg_match('/^-?[0-9]+(?:\.[0-9]+)?$/', $trimmed)) {
+    if (preg_match('/^(true|false|yes|no|null)$/i', $trimmed) || preg_match('/^-?[0-9]+$/', $trimmed)) {
         return $trimmed;
     }
     return '"' . addcslashes($value, '\\"') . '"';

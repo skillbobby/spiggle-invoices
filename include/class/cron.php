@@ -373,6 +373,7 @@ class cron {
                         // email invoice
                         if( ($value['email_biller'] == "1") OR ($value['email_customer'] == "1") )
                         {
+                            try {
                             $export = new export();
                             $export -> domain_id = $domain_id;
                             $export -> format = "pdf";
@@ -382,6 +383,7 @@ class cron {
                             $export -> execute();
 
                             #$attachment = file_get_contents('./tmp/cache/' . $pdf_file_name);
+                            require_once __DIR__ . '/email/body.php';
                             $email = new email();
                             $email -> domain_id = $domain_id;
                             $email -> id = $invoice['id'];
@@ -398,9 +400,13 @@ class cron {
                             $email -> from_friendly = $biller['name'];
 							$email -> to = $this->getEmailSendAddresses($value, $customer['email'], $biller['email']);
                             $email -> invoice_name = $invoice['index_name'];
-                            $email -> subject = $email->set_subject();
                             $email -> attachment = $pdf_file_name_invoice;
+                            $email -> subject = $email->set_subject();
                             $return['email_message'] = $email -> send ();
+                            } catch (Throwable $emailError) {
+                                error_log('Recurring invoice email failed for invoice ' . ($invoice['id'] ?? '') . ': ' . $emailError->getMessage());
+                                $return['email_message_' . $value['cron_id']] = 'Email failed: ' . $emailError->getMessage();
+                            }
 
                         }
 
